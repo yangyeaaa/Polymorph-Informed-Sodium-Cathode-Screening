@@ -1,0 +1,18 @@
+# CPU analysis and benchmark
+numpy
+pandas
+scipy
+scikit-learn
+ngboost
+pymatgen
+matminer
+matplotlib
+torch            # MiniCGCNN / MiniRoost
+# ALIGNN baseline (GPU): install alignn and a CUDA build of dgl following the ALIGNN instructions
+# alignn
+# dgl
+
+# CHGNet stage (kept in a separate environment in this work)
+# chgnet==0.3.*
+# ase
+# mp-api

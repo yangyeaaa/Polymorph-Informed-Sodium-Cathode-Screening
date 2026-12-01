@@ -1,0 +1,814 @@
+formula_discharge,framework,substitution,n_template_support,template_battery_id,template_formulas,chem_class,dominant_tm,ox_discharged,n_na,n_removable,frac_removable,electron_budget,status,n_removable_1e,capacity_1e,capacity_closed_form,capacity_full_desodiation,formula_charge_redox_limit
+NaMnS2,Na1S2,Mn->slot1.0,6,mp-10224_Na,NaVS2;NaVS2;NaTiS2;NaTiS2;NaCrS2;NaVS2,other,Mn,"{""Mn"": 3}",1.0,1.0,1.0,1.0,ok,1.0,188.66601094972475,188.66601094972475,188.66601094972475,MnS2
+NaFeS2,Na1S2,Fe->slot1.0,6,mp-10224_Na,NaVS2;NaVS2;NaTiS2;NaTiS2;NaCrS2;NaVS2,other,Fe,"{""Fe"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaNiS2,Na1S2,Ni->slot1.0,6,mp-10224_Na,NaVS2;NaVS2;NaTiS2;NaTiS2;NaCrS2;NaVS2,other,Ni,"{""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCuS2,Na1S2,Cu->slot1.0,6,mp-10224_Na,NaVS2;NaVS2;NaTiS2;NaTiS2;NaCrS2;NaVS2,other,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCoS2,Na1S2,Co->slot1.0,6,mp-10224_Na,NaVS2;NaVS2;NaTiS2;NaTiS2;NaCrS2;NaVS2,other,Co,"{""Co"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na(CuO2)2,Na1O4,Cu->slot2.0,12,mp-1041961_Na,NaCr2O4;NaV2O4;NaTi2O4;Na(FeO2)2;NaMn2O4;NaV2O4;NaCr2O4;Na(NiO2)2;NaCr2O4;Na(FeO2)2;NaMn2O4;NaV2O4,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na(CoO2)2,Na1O4,Co->slot2.0,12,mp-1041961_Na,NaCr2O4;NaV2O4;NaTi2O4;Na(FeO2)2;NaMn2O4;NaV2O4;NaCr2O4;Na(NiO2)2;NaCr2O4;Na(FeO2)2;NaMn2O4;NaV2O4,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaMnFeO4,Na1O4,Fe/Mn mix slot2.0,12,mp-1041961_Na,NaCr2O4;NaV2O4;NaTi2O4;Na(FeO2)2;NaMn2O4;NaV2O4;NaCr2O4;Na(NiO2)2;NaCr2O4;Na(FeO2)2;NaMn2O4;NaV2O4,other,Mn,"{""Mn"": 4, ""Fe"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaFeNiO4,Na1O4,Fe/Ni mix slot2.0,12,mp-1041961_Na,NaCr2O4;NaV2O4;NaTi2O4;Na(FeO2)2;NaMn2O4;NaV2O4;NaCr2O4;Na(NiO2)2;NaCr2O4;Na(FeO2)2;NaMn2O4;NaV2O4,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMnNiO4,Na1O4,Mn/Ni mix slot2.0,12,mp-1041961_Na,NaCr2O4;NaV2O4;NaTi2O4;Na(FeO2)2;NaMn2O4;NaV2O4;NaCr2O4;Na(NiO2)2;NaCr2O4;Na(FeO2)2;NaMn2O4;NaV2O4,other,Mn,"{""Mn"": 4, ""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCoNiO4,Na1O4,Ni/Co mix slot2.0,12,mp-1041961_Na,NaCr2O4;NaV2O4;NaTi2O4;Na(FeO2)2;NaMn2O4;NaV2O4;NaCr2O4;Na(NiO2)2;NaCr2O4;Na(FeO2)2;NaMn2O4;NaV2O4,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFeCoO4,Na1O4,Fe/Co mix slot2.0,12,mp-1041961_Na,NaCr2O4;NaV2O4;NaTi2O4;Na(FeO2)2;NaMn2O4;NaV2O4;NaCr2O4;Na(NiO2)2;NaCr2O4;Na(FeO2)2;NaMn2O4;NaV2O4,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2MnF5,F5Na2,Mn->slot1.0,1,mp-1101189_Na,Na2VF5,other,Mn,"{""Mn"": 3}",2.0,1.0,0.5,1.0,ok,1.0,136.80534902137924,136.80534902137924,273.6106980427585,NaMnF5
+Na2FeF5,F5Na2,Fe->slot1.0,1,mp-1101189_Na,Na2VF5,other,Fe,"{""Fe"": 3}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2NiF5,F5Na2,Ni->slot1.0,1,mp-1101189_Na,Na2VF5,other,Ni,"{""Ni"": 3}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2CrF5,F5Na2,Cr->slot1.0,1,mp-1101189_Na,Na2VF5,other,Cr,"{""Cr"": 3}",2.0,1.0,0.5,1.0,ok,1.0,138.8910551126121,138.8910551126121,277.7821102252242,NaCrF5
+Na2CuF5,F5Na2,Cu->slot1.0,1,mp-1101189_Na,Na2VF5,other,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2CoF5,F5Na2,Co->slot1.0,1,mp-1101189_Na,Na2VF5,other,Co,"{""Co"": 3}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2TiF5,F5Na2,Ti->slot1.0,1,mp-1101189_Na,Na2VF5,other,Ti,"{""Ti"": 3}",2.0,1.0,0.5,1.0,ok,1.0,141.92801468372164,141.92801468372164,283.8560293674433,NaTiF5
+Na3Mn5O10,Na3O10,Mn->slot5.0,1,mp-1297798_Na,Na3V5O10,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3(FeO2)5,Na3O10,Fe->slot5.0,1,mp-1297798_Na,Na3V5O10,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3(NiO2)5,Na3O10,Ni->slot5.0,1,mp-1297798_Na,Na3V5O10,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na3Cr5O10,Na3O10,Cr->slot5.0,1,mp-1297798_Na,Na3V5O10,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na3(CuO2)5,Na3O10,Cu->slot5.0,1,mp-1297798_Na,Na3V5O10,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3(CoO2)5,Na3O10,Co->slot5.0,1,mp-1297798_Na,Na3V5O10,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na3Ti5O10,Na3O10,Ti->slot5.0,1,mp-1297798_Na,Na3V5O10,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na3Mn(Fe2O5)2,Na3O10,Fe/Mn mix slot5.0,1,mp-1297798_Na,Na3V5O10,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Fe4NiO10,Na3O10,Fe/Ni mix slot5.0,1,mp-1297798_Na,Na3V5O10,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Mn4NiO10,Na3O10,Mn/Ni mix slot5.0,1,mp-1297798_Na,Na3V5O10,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3Co(Ni2O5)2,Na3O10,Ni/Co mix slot5.0,1,mp-1297798_Na,Na3V5O10,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na3Fe4CoO10,Na3O10,Fe/Co mix slot5.0,1,mp-1297798_Na,Na3V5O10,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMnF4,F4Na1,Mn->slot1.0,1,mp-17999_Na,NaVF4,other,Mn,"{""Mn"": 3}",1.0,1.0,1.0,1.0,ok,1.0,174.12443252955606,174.12443252955606,174.12443252955606,MnF4
+NaFeF4,F4Na1,Fe->slot1.0,1,mp-17999_Na,NaVF4,other,Fe,"{""Fe"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaNiF4,F4Na1,Ni->slot1.0,1,mp-17999_Na,NaVF4,other,Ni,"{""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCrF4,F4Na1,Cr->slot1.0,1,mp-17999_Na,NaVF4,other,Cr,"{""Cr"": 3}",1.0,1.0,1.0,1.0,ok,1.0,177.5173737199804,177.5173737199804,177.5173737199804,CrF4
+NaCuF4,F4Na1,Cu->slot1.0,1,mp-17999_Na,NaVF4,other,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCoF4,F4Na1,Co->slot1.0,1,mp-17999_Na,NaVF4,other,Co,"{""Co"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaTiF4,F4Na1,Ti->slot1.0,1,mp-17999_Na,NaVF4,other,Ti,"{""Ti"": 3}",1.0,1.0,1.0,1.0,ok,1.0,182.50876003743556,182.50876003743556,182.50876003743556,TiF4
+NaMn6O11,Na1O11,Mn->slot6.0,1,mp-18528_Na,NaV6O11,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaFe6O11,Na1O11,Fe->slot6.0,1,mp-18528_Na,NaV6O11,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNi6O11,Na1O11,Ni->slot6.0,1,mp-18528_Na,NaV6O11,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr6O11,Na1O11,Cr->slot6.0,1,mp-18528_Na,NaV6O11,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu6O11,Na1O11,Cu->slot6.0,1,mp-18528_Na,NaV6O11,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo6O11,Na1O11,Co->slot6.0,1,mp-18528_Na,NaV6O11,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi6O11,Na1O11,Ti->slot6.0,1,mp-18528_Na,NaV6O11,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn3Fe3O11,Na1O11,Fe/Mn mix slot6.0,1,mp-18528_Na,NaV6O11,other,Mn,"{""Mn"": 4, ""Fe"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaFe3Ni3O11,Na1O11,Fe/Ni mix slot6.0,1,mp-18528_Na,NaV6O11,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn3Ni3O11,Na1O11,Mn/Ni mix slot6.0,1,mp-18528_Na,NaV6O11,other,Mn,"{""Mn"": 4, ""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCo3Ni3O11,Na1O11,Ni/Co mix slot6.0,1,mp-18528_Na,NaV6O11,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe3Co3O11,Na1O11,Fe/Co mix slot6.0,1,mp-18528_Na,NaV6O11,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Mn6O13,Na2O13,Mn->slot6.0,1,mp-18896_Na,Na2V6O13,oxide,Mn,"{""Mn"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Fe6O13,Na2O13,Fe->slot6.0,1,mp-18896_Na,Na2V6O13,oxide,Fe,"{""Fe"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Ni6O13,Na2O13,Ni->slot6.0,1,mp-18896_Na,Na2V6O13,oxide,Ni,"{""Ni"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Cr6O13,Na2O13,Cr->slot6.0,1,mp-18896_Na,Na2V6O13,oxide,Cr,"{""Cr"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Cu6O13,Na2O13,Cu->slot6.0,1,mp-18896_Na,Na2V6O13,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2Co6O13,Na2O13,Co->slot6.0,1,mp-18896_Na,Na2V6O13,oxide,Co,"{""Co"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Ti6O13,Na2O13,Ti->slot6.0,1,mp-18896_Na,Na2V6O13,oxide,Ti,"{""Ti"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Mn3Fe3O13,Na2O13,Fe/Mn mix slot6.0,1,mp-18896_Na,Na2V6O13,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2Fe3Ni3O13,Na2O13,Fe/Ni mix slot6.0,1,mp-18896_Na,Na2V6O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Mn3Ni3O13,Na2O13,Mn/Ni mix slot6.0,1,mp-18896_Na,Na2V6O13,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2Co3Ni3O13,Na2O13,Ni/Co mix slot6.0,1,mp-18896_Na,Na2V6O13,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Fe3Co3O13,Na2O13,Fe/Co mix slot6.0,1,mp-18896_Na,Na2V6O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaV7O12,Na1O12,V->slot7.0,1,mp-18999_Na,NaMn7O12,oxide,V,,,,,,rejected_oxidation_state,,,,,
+NaFe7O12,Na1O12,Fe->slot7.0,1,mp-18999_Na,NaMn7O12,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNi7O12,Na1O12,Ni->slot7.0,1,mp-18999_Na,NaMn7O12,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr7O12,Na1O12,Cr->slot7.0,1,mp-18999_Na,NaMn7O12,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu7O12,Na1O12,Cu->slot7.0,1,mp-18999_Na,NaMn7O12,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo7O12,Na1O12,Co->slot7.0,1,mp-18999_Na,NaMn7O12,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi7O12,Na1O12,Ti->slot7.0,1,mp-18999_Na,NaMn7O12,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn(FeO2)6,Na1O12,Fe/Mn mix slot7.0,1,mp-18999_Na,NaMn7O12,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaFe6NiO12,Na1O12,Fe/Ni mix slot7.0,1,mp-18999_Na,NaMn7O12,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn6NiO12,Na1O12,Mn/Ni mix slot7.0,1,mp-18999_Na,NaMn7O12,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaCo(NiO2)6,Na1O12,Ni/Co mix slot7.0,1,mp-18999_Na,NaMn7O12,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe6CoO12,Na1O12,Fe/Co mix slot7.0,1,mp-18999_Na,NaMn7O12,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn2O5,Na1O5,Mn->slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaFe2O5,Na1O5,Fe->slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNi2O5,Na1O5,Ni->slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr2O5,Na1O5,Cr->slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu2O5,Na1O5,Cu->slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo2O5,Na1O5,Co->slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi2O5,Na1O5,Ti->slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMnFeO5,Na1O5,Fe/Mn mix slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaFeNiO5,Na1O5,Fe/Ni mix slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMnNiO5,Na1O5,Mn/Ni mix slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaCoNiO5,Na1O5,Ni/Co mix slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFeCoO5,Na1O5,Fe/Co mix slot2.0,3,mp-19111_Na,NaV2O5;NaV2O5;NaV2O5,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn3O8,Na1O8,Mn->slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV3O8,Na1O8,V->slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,oxide,V,"{""V"": 5}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaFe3O8,Na1O8,Fe->slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNi3O8,Na1O8,Ni->slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCu3O8,Na1O8,Cu->slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo3O8,Na1O8,Co->slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi3O8,Na1O8,Ti->slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn(FeO4)2,Na1O8,Fe/Mn mix slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaFe2NiO8,Na1O8,Fe/Ni mix slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn2NiO8,Na1O8,Mn/Ni mix slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaCo(NiO4)2,Na1O8,Ni/Co mix slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe2CoO8,Na1O8,Fe/Co mix slot3.0,2,mp-19280_Na,NaCr3O8;NaCr3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Mn2O6,Na7O6,Mn->slot2.0,1,mp-19427_Na,Na7(CoO3)2,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7V2O6,Na7O6,V->slot2.0,1,mp-19427_Na,Na7(CoO3)2,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na7(FeO3)2,Na7O6,Fe->slot2.0,1,mp-19427_Na,Na7(CoO3)2,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7(NiO3)2,Na7O6,Ni->slot2.0,1,mp-19427_Na,Na7(CoO3)2,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na7Cr2O6,Na7O6,Cr->slot2.0,1,mp-19427_Na,Na7(CoO3)2,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na7(CuO3)2,Na7O6,Cu->slot2.0,1,mp-19427_Na,Na7(CoO3)2,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na7Ti2O6,Na7O6,Ti->slot2.0,1,mp-19427_Na,Na7(CoO3)2,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na7MnFeO6,Na7O6,Fe/Mn mix slot2.0,1,mp-19427_Na,Na7(CoO3)2,other,Mn,"{""Mn"": 2, ""Fe"": 3}",7.0,2.0,0.2857142857142857,2.0,ok,1.0,72.88798051257152,145.77596102514303,510.2158635880006,Na5MnFeO6
+Na7FeNiO6,Na7O6,Fe/Ni mix slot2.0,1,mp-19427_Na,Na7(CoO3)2,other,Fe,"{""Fe"": 3, ""Ni"": 2}",7.0,1.0,0.14285714285714285,1.0,ok,1.0,72.15111006849976,72.15111006849976,505.0577704794983,Na6FeNiO6
+Na7MnNiO6,Na7O6,Mn/Ni mix slot2.0,1,mp-19427_Na,Na7(CoO3)2,other,Mn,"{""Mn"": 3, ""Ni"": 2}",7.0,2.0,0.2857142857142857,2.0,ok,2.0,144.65540707458922,144.65540707458922,506.29392476106227,Na5MnNiO6
+Na7CoNiO6,Na7O6,Ni/Co mix slot2.0,1,mp-19427_Na,Na7(CoO3)2,other,Ni,"{""Co"": 3, ""Ni"": 2}",7.0,1.0,0.14285714285714285,1.0,ok,1.0,71.55622053056298,71.55622053056298,500.8935437139408,Na6CoNiO6
+Na7FeCoO6,Na7O6,Fe/Co mix slot2.0,1,mp-19427_Na,Na7(CoO3)2,other,Fe,"{""Fe"": 3, ""Co"": 2}",7.0,1.0,0.14285714285714285,1.0,ok,1.0,72.10456356128387,72.10456356128387,504.7319449289871,Na6FeCoO6
+Na5VO4,Na5O4,V->slot1.0,3,mp-21792_Na,Na5CoO4;Na5NiO4;Na5MnO4,oxide,V,"{""V"": 3}",5.0,2.0,0.4,2.0,ok,1.0,116.58497787357,233.16995574714,582.92488936785,Na3VO4
+Na5FeO4,Na5O4,Fe->slot1.0,3,mp-21792_Na,Na5CoO4;Na5NiO4;Na5MnO4,oxide,Fe,"{""Fe"": 3}",5.0,1.0,0.2,1.0,ok,1.0,114.15015987756377,114.15015987756377,570.7507993878188,Na4FeO4
+Na5CrO4,Na5O4,Cr->slot1.0,3,mp-21792_Na,Na5CoO4;Na5NiO4;Na5MnO4,oxide,Cr,"{""Cr"": 3}",5.0,1.0,0.2,1.0,ok,1.0,116.05259213702186,116.05259213702186,580.2629606851093,Na4CrO4
+Na5CuO4,Na5O4,Cu->slot1.0,3,mp-21792_Na,Na5CoO4;Na5NiO4;Na5MnO4,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na5TiO4,Na5O4,Ti->slot1.0,3,mp-21792_Na,Na5CoO4;Na5NiO4;Na5MnO4,oxide,Ti,"{""Ti"": 3}",5.0,1.0,0.2,1.0,ok,1.0,118.16530972849961,118.16530972849961,590.8265486424981,Na4TiO4
+Na2MnO2,Na2O2,Mn->slot1.0,2,mp-25206_Na,Na2NiO2;Na2CuO2,oxide,Mn,"{""Mn"": 2}",2.0,2.0,1.0,2.0,ok,1.0,201.64166693826687,403.28333387653373,403.28333387653373,MnO2
+Na2VO2,Na2O2,V->slot1.0,2,mp-25206_Na,Na2NiO2;Na2CuO2,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na2FeO2,Na2O2,Fe->slot1.0,2,mp-25206_Na,Na2NiO2;Na2CuO2,oxide,Fe,"{""Fe"": 2}",2.0,2.0,1.0,2.0,ok,1.0,200.2750897776171,400.5501795552342,400.5501795552342,FeO2
+Na2CrO2,Na2O2,Cr->slot1.0,2,mp-25206_Na,Na2NiO2;Na2CuO2,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2CoO2,Na2O2,Co->slot1.0,2,mp-25206_Na,Na2NiO2;Na2CuO2,oxide,Co,"{""Co"": 2}",2.0,2.0,1.0,2.0,ok,1.0,195.7576578652447,391.5153157304894,391.5153157304894,CoO2
+Na2TiO2,Na2O2,Ti->slot1.0,2,mp-25206_Na,Na2NiO2;Na2CuO2,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na2Mn6O15,Na2O15,Mn->slot6.0,1,mp-25207_Na,Na2V6O15,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2(Fe2O5)3,Na2O15,Fe->slot6.0,1,mp-25207_Na,Na2V6O15,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2(Ni2O5)3,Na2O15,Ni->slot6.0,1,mp-25207_Na,Na2V6O15,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Cr6O15,Na2O15,Cr->slot6.0,1,mp-25207_Na,Na2V6O15,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2(Cu2O5)3,Na2O15,Cu->slot6.0,1,mp-25207_Na,Na2V6O15,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2(Co2O5)3,Na2O15,Co->slot6.0,1,mp-25207_Na,Na2V6O15,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na2Ti6O15,Na2O15,Ti->slot6.0,1,mp-25207_Na,Na2V6O15,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na2Mn3(FeO5)3,Na2O15,Fe/Mn mix slot6.0,1,mp-25207_Na,Na2V6O15,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2Fe3(NiO5)3,Na2O15,Fe/Ni mix slot6.0,1,mp-25207_Na,Na2V6O15,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Mn3(NiO5)3,Na2O15,Mn/Ni mix slot6.0,1,mp-25207_Na,Na2V6O15,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2Co3(NiO5)3,Na2O15,Ni/Co mix slot6.0,1,mp-25207_Na,Na2V6O15,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Fe3(CoO5)3,Na2O15,Fe/Co mix slot6.0,1,mp-25207_Na,Na2V6O15,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na14V2O9,Na14O9,V->slot2.0,1,mp-27569_Na,Na14Mn2O9,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na14Fe2O9,Na14O9,Fe->slot2.0,1,mp-27569_Na,Na14Mn2O9,oxide,Fe,"{""Fe"": 2}",14.0,4.0,0.2857142857142857,4.0,ok,2.0,92.81233359320021,185.62466718640042,649.6863351524014,Na10Fe2O9
+Na14Ni2O9,Na14O9,Ni->slot2.0,1,mp-27569_Na,Na14Mn2O9,oxide,Ni,"{""Ni"": 2}",14.0,4.0,0.2857142857142857,4.0,ok,2.0,91.90578575514245,183.8115715102849,643.3405002859971,Na10Ni2O9
+Na14Cr2O9,Na14O9,Cr->slot2.0,1,mp-27569_Na,Na14Mn2O9,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na14Cu2O9,Na14O9,Cu->slot2.0,1,mp-27569_Na,Na14Mn2O9,oxide,Cu,"{""Cu"": 2}",14.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na14Co2O9,Na14O9,Co->slot2.0,1,mp-27569_Na,Na14Mn2O9,oxide,Co,"{""Co"": 2}",14.0,4.0,0.2857142857142857,4.0,ok,2.0,91.83027478251701,183.66054956503402,642.811923477619,Na10Co2O9
+Na14Ti2O9,Na14O9,Ti->slot2.0,1,mp-27569_Na,Na14Mn2O9,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na14MnFeO9,Na14O9,Fe/Mn mix slot2.0,1,mp-27569_Na,Na14Mn2O9,other,Mn,"{""Mn"": 2, ""Fe"": 2}",14.0,3.0,0.21428571428571427,3.0,ok,2.0,92.95831275753035,139.4374691362955,650.7081893027124,Na11MnFeO9
+Na14FeNiO9,Na14O9,Fe/Ni mix slot2.0,1,mp-27569_Na,Na14Mn2O9,other,Fe,"{""Fe"": 2, ""Ni"": 2}",14.0,2.0,0.14285714285714285,2.0,ok,2.0,92.35683512525976,92.35683512525976,646.4978458768184,Na12FeNiO9
+Na14MnNiO9,Na14O9,Mn/Ni mix slot2.0,1,mp-27569_Na,Na14Mn2O9,other,Mn,"{""Mn"": 2, ""Ni"": 2}",14.0,3.0,0.21428571428571427,3.0,ok,2.0,92.50138383532392,138.75207575298586,647.5096868472674,Na11MnNiO9
+Na14CoNiO9,Na14O9,Ni/Co mix slot2.0,1,mp-27569_Na,Na14Mn2O9,other,Ni,"{""Co"": 2, ""Ni"": 2}",14.0,2.0,0.14285714285714285,2.0,ok,2.0,91.86801475225946,91.86801475225946,643.0761032658162,Na12CoNiO9
+Na14FeCoO9,Na14O9,Fe/Co mix slot2.0,1,mp-27569_Na,Na14Mn2O9,other,Fe,"{""Fe"": 2, ""Co"": 2}",14.0,2.0,0.14285714285714285,2.0,ok,2.0,92.3186925493096,92.3186925493096,646.2308478451672,Na12FeCoO9
+NaMn8O13,Na1O13,Mn->slot8.0,1,mp-28649_Na,NaTi8O13,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV8O13,Na1O13,V->slot8.0,1,mp-28649_Na,NaTi8O13,oxide,V,,,,,,rejected_oxidation_state,,,,,
+NaFe8O13,Na1O13,Fe->slot8.0,1,mp-28649_Na,NaTi8O13,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNi8O13,Na1O13,Ni->slot8.0,1,mp-28649_Na,NaTi8O13,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr8O13,Na1O13,Cr->slot8.0,1,mp-28649_Na,NaTi8O13,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu8O13,Na1O13,Cu->slot8.0,1,mp-28649_Na,NaTi8O13,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo8O13,Na1O13,Co->slot8.0,1,mp-28649_Na,NaTi8O13,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaMn4Fe4O13,Na1O13,Fe/Mn mix slot8.0,1,mp-28649_Na,NaTi8O13,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaFe4Ni4O13,Na1O13,Fe/Ni mix slot8.0,1,mp-28649_Na,NaTi8O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn4Ni4O13,Na1O13,Mn/Ni mix slot8.0,1,mp-28649_Na,NaTi8O13,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaCo4Ni4O13,Na1O13,Ni/Co mix slot8.0,1,mp-28649_Na,NaTi8O13,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe4Co4O13,Na1O13,Fe/Co mix slot8.0,1,mp-28649_Na,NaTi8O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Mn3O7,Na2O7,Mn->slot3.0,1,mp-29793_Na,Na2V3O7,oxide,Mn,"{""Mn"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Fe3O7,Na2O7,Fe->slot3.0,1,mp-29793_Na,Na2V3O7,oxide,Fe,"{""Fe"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Ni3O7,Na2O7,Ni->slot3.0,1,mp-29793_Na,Na2V3O7,oxide,Ni,"{""Ni"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Cr3O7,Na2O7,Cr->slot3.0,1,mp-29793_Na,Na2V3O7,oxide,Cr,"{""Cr"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Cu3O7,Na2O7,Cu->slot3.0,1,mp-29793_Na,Na2V3O7,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2Co3O7,Na2O7,Co->slot3.0,1,mp-29793_Na,Na2V3O7,oxide,Co,"{""Co"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Ti3O7,Na2O7,Ti->slot3.0,1,mp-29793_Na,Na2V3O7,oxide,Ti,"{""Ti"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2MnFe2O7,Na2O7,Fe/Mn mix slot3.0,1,mp-29793_Na,Na2V3O7,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Fe2NiO7,Na2O7,Fe/Ni mix slot3.0,1,mp-29793_Na,Na2V3O7,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Mn2NiO7,Na2O7,Mn/Ni mix slot3.0,1,mp-29793_Na,Na2V3O7,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2CoNi2O7,Na2O7,Ni/Co mix slot3.0,1,mp-29793_Na,Na2V3O7,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Fe2CoO7,Na2O7,Fe/Co mix slot3.0,1,mp-29793_Na,Na2V3O7,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn2O2,Na1O2,Mn->slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV2O2,Na1O2,V->slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na(FeO)2,Na1O2,Fe->slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na(NiO)2,Na1O2,Ni->slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr2O2,Na1O2,Cr->slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na(CoO)2,Na1O2,Co->slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi2O2,Na1O2,Ti->slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMnFeO2,Na1O2,Fe/Mn mix slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaFeNiO2,Na1O2,Fe/Ni mix slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMnNiO2,Na1O2,Mn/Ni mix slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaCoNiO2,Na1O2,Ni/Co mix slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFeCoO2,Na1O2,Fe/Co mix slot2.0,2,mp-505090_Na,Na(CuO)2;Na(CuO)2,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn5O8,Na1O8,Mn->slot5.0,1,mp-510746_Na,NaFe5O8,oxide,Mn,"{""Mn"": 3}",1.0,1.0,1.0,5.0,ok,1.0,62.96228087656666,62.96228087656666,62.96228087656666,Mn5O8
+NaV5O8,Na1O8,V->slot5.0,1,mp-510746_Na,NaFe5O8,oxide,V,"{""V"": 3}",1.0,1.0,1.0,10.0,ok,1.0,66.06354116459246,66.06354116459246,66.06354116459246,V5O8
+NaNi5O8,Na1O8,Ni->slot5.0,1,mp-510746_Na,NaFe5O8,oxide,Ni,"{""Ni"": 3}",1.0,1.0,1.0,5.0,ok,1.0,60.302311603798515,60.302311603798515,60.302311603798515,Ni5O8
+NaCr5O8,Na1O8,Cr->slot5.0,1,mp-510746_Na,NaFe5O8,oxide,Cr,"{""Cr"": 3}",1.0,1.0,1.0,5.0,ok,1.0,65.21589561137554,65.21589561137554,65.21589561137554,Cr5O8
+NaCu5O8,Na1O8,Cu->slot5.0,1,mp-510746_Na,NaFe5O8,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo5O8,Na1O8,Co->slot5.0,1,mp-510746_Na,NaFe5O8,oxide,Co,"{""Co"": 3}",1.0,1.0,1.0,5.0,ok,1.0,60.14007484657145,60.14007484657145,60.14007484657145,Co5O8
+NaTi5O8,Na1O8,Ti->slot5.0,1,mp-510746_Na,NaFe5O8,oxide,Ti,"{""Ti"": 3}",1.0,1.0,1.0,5.0,ok,1.0,68.6654110828189,68.6654110828189,68.6654110828189,Ti5O8
+NaMn(FeO2)4,Na1O8,Fe/Mn mix slot5.0,1,mp-510746_Na,NaFe5O8,other,Fe,"{""Mn"": 3, ""Fe"": 3}",1.0,1.0,1.0,1.0,ok,1.0,62.430218873245515,62.430218873245515,62.430218873245515,Mn(FeO2)4
+NaFe4NiO8,Na1O8,Fe/Ni mix slot5.0,1,mp-510746_Na,NaFe5O8,other,Fe,"{""Fe"": 3, ""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaMn4NiO8,Na1O8,Mn/Ni mix slot5.0,1,mp-510746_Na,NaFe5O8,other,Mn,"{""Mn"": 3, ""Ni"": 3}",1.0,1.0,1.0,4.0,ok,1.0,62.41167795207131,62.41167795207131,62.41167795207131,Mn4NiO8
+NaCo(NiO2)4,Na1O8,Ni/Co mix slot5.0,1,mp-510746_Na,NaFe5O8,other,Ni,"{""Co"": 3, ""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaFe4CoO8,Na1O8,Fe/Co mix slot5.0,1,mp-510746_Na,NaFe5O8,other,Fe,"{""Fe"": 3, ""Co"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Mn6O13,Na3O13,Mn->slot6.0,1,mp-5449_Na,Na3Ti6O13,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3V6O13,Na3O13,V->slot6.0,1,mp-5449_Na,Na3Ti6O13,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na3Fe6O13,Na3O13,Fe->slot6.0,1,mp-5449_Na,Na3Ti6O13,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Ni6O13,Na3O13,Ni->slot6.0,1,mp-5449_Na,Na3Ti6O13,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na3Cr6O13,Na3O13,Cr->slot6.0,1,mp-5449_Na,Na3Ti6O13,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na3Cu6O13,Na3O13,Cu->slot6.0,1,mp-5449_Na,Na3Ti6O13,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3Co6O13,Na3O13,Co->slot6.0,1,mp-5449_Na,Na3Ti6O13,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na3Mn3Fe3O13,Na3O13,Fe/Mn mix slot6.0,1,mp-5449_Na,Na3Ti6O13,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3Fe3Ni3O13,Na3O13,Fe/Ni mix slot6.0,1,mp-5449_Na,Na3Ti6O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Mn3Ni3O13,Na3O13,Mn/Ni mix slot6.0,1,mp-5449_Na,Na3Ti6O13,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3Co3Ni3O13,Na3O13,Ni/Co mix slot6.0,1,mp-5449_Na,Na3Ti6O13,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na3Fe3Co3O13,Na3O13,Fe/Co mix slot6.0,1,mp-5449_Na,Na3Ti6O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3MnF6,F6Na3,Mn->slot1.0,1,mp-558418_Na,Na3CrF6,other,Mn,"{""Mn"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,112.65965592959844,112.65965592959844,337.9789677887953,Na2MnF6
+Na3VF6,F6Na3,V->slot1.0,1,mp-558418_Na,Na3CrF6,other,V,"{""V"": 3}",3.0,2.0,0.6666666666666666,2.0,ok,1.0,114.58461113528517,229.16922227057034,343.75383340585546,NaVF6
+Na3FeF6,F6Na3,Fe->slot1.0,1,mp-558418_Na,Na3CrF6,other,Fe,"{""Fe"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3NiF6,F6Na3,Ni->slot1.0,1,mp-558418_Na,Na3CrF6,other,Ni,"{""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3CuF6,F6Na3,Cu->slot1.0,1,mp-558418_Na,Na3CrF6,other,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3CoF6,F6Na3,Co->slot1.0,1,mp-558418_Na,Na3CrF6,other,Co,"{""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3TiF6,F6Na3,Ti->slot1.0,1,mp-558418_Na,Na3CrF6,other,Ti,"{""Ti"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,116.11082255565672,116.11082255565672,348.3324676669701,Na2TiF6
+NaFeF3,F3Na1,Fe->slot1.0,2,mp-560242_Na,NaMnF3;NaVF3,other,Fe,"{""Fe"": 2}",1.0,1.0,1.0,1.0,ok,1.0,197.31639042749475,197.31639042749475,197.31639042749475,FeF3
+NaNiF3,F3Na1,Ni->slot1.0,2,mp-560242_Na,NaMnF3;NaVF3,other,Ni,"{""Ni"": 2}",1.0,1.0,1.0,1.0,ok,1.0,193.2635884620203,193.2635884620203,193.2635884620203,NiF3
+NaCrF3,F3Na1,Cr->slot1.0,2,mp-560242_Na,NaMnF3;NaVF3,other,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCuF3,F3Na1,Cu->slot1.0,2,mp-560242_Na,NaMnF3;NaVF3,other,Cu,"{""Cu"": 2}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCoF3,F3Na1,Co->slot1.0,2,mp-560242_Na,NaMnF3;NaVF3,other,Co,"{""Co"": 2}",1.0,1.0,1.0,1.0,ok,1.0,192.92998457923903,192.92998457923903,192.92998457923903,CoF3
+Na9Mn14O35,Na9O35,Mn->slot14.0,1,mp-560778_Na,Na9V14O35,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na9(Fe2O5)7,Na9O35,Fe->slot14.0,1,mp-560778_Na,Na9V14O35,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9(Ni2O5)7,Na9O35,Ni->slot14.0,1,mp-560778_Na,Na9V14O35,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na9Cr14O35,Na9O35,Cr->slot14.0,1,mp-560778_Na,Na9V14O35,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na9(Cu2O5)7,Na9O35,Cu->slot14.0,1,mp-560778_Na,Na9V14O35,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na9(Co2O5)7,Na9O35,Co->slot14.0,1,mp-560778_Na,Na9V14O35,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na9Ti14O35,Na9O35,Ti->slot14.0,1,mp-560778_Na,Na9V14O35,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na9Mn7(FeO5)7,Na9O35,Fe/Mn mix slot14.0,1,mp-560778_Na,Na9V14O35,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na9Fe7(NiO5)7,Na9O35,Fe/Ni mix slot14.0,1,mp-560778_Na,Na9V14O35,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9Mn7(NiO5)7,Na9O35,Mn/Ni mix slot14.0,1,mp-560778_Na,Na9V14O35,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na9Co7(NiO5)7,Na9O35,Ni/Co mix slot14.0,1,mp-560778_Na,Na9V14O35,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na9Fe7(CoO5)7,Na9O35,Fe/Co mix slot14.0,1,mp-560778_Na,Na9V14O35,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMnO,Na1O1,Mn->slot1.0,1,mp-7469_Na,NaCuO,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaVO,Na1O1,V->slot1.0,1,mp-7469_Na,NaCuO,oxide,V,,,,,,rejected_oxidation_state,,,,,
+NaFeO,Na1O1,Fe->slot1.0,1,mp-7469_Na,NaCuO,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNiO,Na1O1,Ni->slot1.0,1,mp-7469_Na,NaCuO,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCrO,Na1O1,Cr->slot1.0,1,mp-7469_Na,NaCuO,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCoO,Na1O1,Co->slot1.0,1,mp-7469_Na,NaCuO,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTiO,Na1O1,Ti->slot1.0,1,mp-7469_Na,NaCuO,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn5O10,Na1O10,Mn->slot5.0,1,mp-752583_Na,NaV5O10,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na(FeO2)5,Na1O10,Fe->slot5.0,1,mp-752583_Na,NaV5O10,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na(NiO2)5,Na1O10,Ni->slot5.0,1,mp-752583_Na,NaV5O10,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr5O10,Na1O10,Cr->slot5.0,1,mp-752583_Na,NaV5O10,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na(CuO2)5,Na1O10,Cu->slot5.0,1,mp-752583_Na,NaV5O10,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na(CoO2)5,Na1O10,Co->slot5.0,1,mp-752583_Na,NaV5O10,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi5O10,Na1O10,Ti->slot5.0,1,mp-752583_Na,NaV5O10,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn(Fe2O5)2,Na1O10,Fe/Mn mix slot5.0,1,mp-752583_Na,NaV5O10,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaFe4NiO10,Na1O10,Fe/Ni mix slot5.0,1,mp-752583_Na,NaV5O10,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn4NiO10,Na1O10,Mn/Ni mix slot5.0,1,mp-752583_Na,NaV5O10,other,Mn,"{""Mn"": 4, ""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCo(Ni2O5)2,Na1O10,Ni/Co mix slot5.0,1,mp-752583_Na,NaV5O10,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe4CoO10,Na1O10,Fe/Co mix slot5.0,1,mp-752583_Na,NaV5O10,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Mn7O13,Na7O13,Mn->slot7.0,1,mp-752584_Na,Na7Cu7O13,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7V7O13,Na7O13,V->slot7.0,1,mp-752584_Na,Na7Cu7O13,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na7Fe7O13,Na7O13,Fe->slot7.0,1,mp-752584_Na,Na7Cu7O13,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Ni7O13,Na7O13,Ni->slot7.0,1,mp-752584_Na,Na7Cu7O13,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na7Cr7O13,Na7O13,Cr->slot7.0,1,mp-752584_Na,Na7Cu7O13,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na7Co7O13,Na7O13,Co->slot7.0,1,mp-752584_Na,Na7Cu7O13,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na7Ti7O13,Na7O13,Ti->slot7.0,1,mp-752584_Na,Na7Cu7O13,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na7MnFe6O13,Na7O13,Fe/Mn mix slot7.0,1,mp-752584_Na,Na7Cu7O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Fe6NiO13,Na7O13,Fe/Ni mix slot7.0,1,mp-752584_Na,Na7Cu7O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Mn6NiO13,Na7O13,Mn/Ni mix slot7.0,1,mp-752584_Na,Na7Cu7O13,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7CoNi6O13,Na7O13,Ni/Co mix slot7.0,1,mp-752584_Na,Na7Cu7O13,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na7Fe6CoO13,Na7O13,Fe/Co mix slot7.0,1,mp-752584_Na,Na7Cu7O13,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na4Mn3O8,Na4O8,Mn->slot3.0,1,mp-752972_Na,Na4V3O8,oxide,Mn,"{""Mn"": 4}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Fe3O8,Na4O8,Fe->slot3.0,1,mp-752972_Na,Na4V3O8,oxide,Fe,"{""Fe"": 4}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Ni3O8,Na4O8,Ni->slot3.0,1,mp-752972_Na,Na4V3O8,oxide,Ni,"{""Ni"": 4}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Cr3O8,Na4O8,Cr->slot3.0,1,mp-752972_Na,Na4V3O8,oxide,Cr,"{""Cr"": 4}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Cu3O8,Na4O8,Cu->slot3.0,1,mp-752972_Na,Na4V3O8,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na4Co3O8,Na4O8,Co->slot3.0,1,mp-752972_Na,Na4V3O8,oxide,Co,"{""Co"": 4}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Ti3O8,Na4O8,Ti->slot3.0,1,mp-752972_Na,Na4V3O8,oxide,Ti,"{""Ti"": 4}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Mn(FeO4)2,Na4O8,Fe/Mn mix slot3.0,1,mp-752972_Na,Na4V3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na4Fe2NiO8,Na4O8,Fe/Ni mix slot3.0,1,mp-752972_Na,Na4V3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na4Mn2NiO8,Na4O8,Mn/Ni mix slot3.0,1,mp-752972_Na,Na4V3O8,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na4Co(NiO4)2,Na4O8,Ni/Co mix slot3.0,1,mp-752972_Na,Na4V3O8,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na4Fe2CoO8,Na4O8,Fe/Co mix slot3.0,1,mp-752972_Na,Na4V3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn5O6,Na1O6,Mn->slot5.0,1,mp-753049_Na,NaNi5O6,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV5O6,Na1O6,V->slot5.0,1,mp-753049_Na,NaNi5O6,oxide,V,,,,,,rejected_oxidation_state,,,,,
+NaFe5O6,Na1O6,Fe->slot5.0,1,mp-753049_Na,NaNi5O6,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaCr5O6,Na1O6,Cr->slot5.0,1,mp-753049_Na,NaNi5O6,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu5O6,Na1O6,Cu->slot5.0,1,mp-753049_Na,NaNi5O6,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo5O6,Na1O6,Co->slot5.0,1,mp-753049_Na,NaNi5O6,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi5O6,Na1O6,Ti->slot5.0,1,mp-753049_Na,NaNi5O6,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn(Fe2O3)2,Na1O6,Fe/Mn mix slot5.0,1,mp-753049_Na,NaNi5O6,other,Fe,"{""Mn"": 3, ""Fe"": 2}",1.0,1.0,1.0,5.0,ok,1.0,67.45833590769846,67.45833590769846,67.45833590769846,Mn(Fe2O3)2
+NaFe4NiO6,Na1O6,Fe/Ni mix slot5.0,1,mp-753049_Na,NaNi5O6,other,Fe,"{""Fe"": 2, ""Ni"": 3}",1.0,1.0,1.0,4.0,ok,1.0,66.82668410720048,66.82668410720048,66.82668410720048,Fe4NiO6
+NaMn4NiO6,Na1O6,Mn/Ni mix slot5.0,1,mp-753049_Na,NaNi5O6,other,Mn,"{""Mn"": 2, ""Ni"": 3}",1.0,1.0,1.0,8.0,ok,1.0,67.43668867169988,67.43668867169988,67.43668867169988,Mn4NiO6
+NaCo(Ni2O3)2,Na1O6,Ni/Co mix slot5.0,1,mp-753049_Na,NaNi5O6,other,Ni,"{""Co"": 3, ""Ni"": 2}",1.0,1.0,1.0,4.0,ok,1.0,64.9429078375575,64.9429078375575,64.9429078375575,Co(Ni2O3)2
+NaFe4CoO6,Na1O6,Fe/Co mix slot5.0,1,mp-753049_Na,NaNi5O6,other,Fe,"{""Fe"": 2, ""Co"": 3}",1.0,1.0,1.0,4.0,ok,1.0,66.7867520610976,66.7867520610976,66.7867520610976,Fe4CoO6
+Na4Mn5O10,Na4O10,Mn->slot5.0,1,mp-753301_Na,Na4(NiO2)5,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na4V5O10,Na4O10,V->slot5.0,1,mp-753301_Na,Na4(NiO2)5,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na4(FeO2)5,Na4O10,Fe->slot5.0,1,mp-753301_Na,Na4(NiO2)5,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na4Cr5O10,Na4O10,Cr->slot5.0,1,mp-753301_Na,Na4(NiO2)5,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na4(CuO2)5,Na4O10,Cu->slot5.0,1,mp-753301_Na,Na4(NiO2)5,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na4(CoO2)5,Na4O10,Co->slot5.0,1,mp-753301_Na,Na4(NiO2)5,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na4Ti5O10,Na4O10,Ti->slot5.0,1,mp-753301_Na,Na4(NiO2)5,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na4Mn(Fe2O5)2,Na4O10,Fe/Mn mix slot5.0,1,mp-753301_Na,Na4(NiO2)5,other,Fe,"{""Mn"": 4, ""Fe"": 3}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Fe4NiO10,Na4O10,Fe/Ni mix slot5.0,1,mp-753301_Na,Na4(NiO2)5,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na4Mn4NiO10,Na4O10,Mn/Ni mix slot5.0,1,mp-753301_Na,Na4(NiO2)5,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na4Co(Ni2O5)2,Na4O10,Ni/Co mix slot5.0,1,mp-753301_Na,Na4(NiO2)5,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na4Fe4CoO10,Na4O10,Fe/Co mix slot5.0,1,mp-753301_Na,Na4(NiO2)5,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Mn3O8,Na5O8,Mn->slot3.0,1,mp-754638_Na,Na5Ti3O8,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5V3O8,Na5O8,V->slot3.0,1,mp-754638_Na,Na5Ti3O8,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na5Fe3O8,Na5O8,Fe->slot3.0,1,mp-754638_Na,Na5Ti3O8,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Ni3O8,Na5O8,Ni->slot3.0,1,mp-754638_Na,Na5Ti3O8,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Cr3O8,Na5O8,Cr->slot3.0,1,mp-754638_Na,Na5Ti3O8,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na5Cu3O8,Na5O8,Cu->slot3.0,1,mp-754638_Na,Na5Ti3O8,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na5Co3O8,Na5O8,Co->slot3.0,1,mp-754638_Na,Na5Ti3O8,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na5Mn(FeO4)2,Na5O8,Fe/Mn mix slot3.0,1,mp-754638_Na,Na5Ti3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Fe2NiO8,Na5O8,Fe/Ni mix slot3.0,1,mp-754638_Na,Na5Ti3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Mn2NiO8,Na5O8,Mn/Ni mix slot3.0,1,mp-754638_Na,Na5Ti3O8,other,Mn,"{""Mn"": 4, ""Ni"": 3}",5.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na5Co(NiO4)2,Na5O8,Ni/Co mix slot3.0,1,mp-754638_Na,Na5Ti3O8,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Fe2CoO8,Na5O8,Fe/Co mix slot3.0,1,mp-754638_Na,Na5Ti3O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn3O4,Na1O4,Mn->slot3.0,1,mp-754800_Na,NaNi3O4,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV3O4,Na1O4,V->slot3.0,1,mp-754800_Na,NaNi3O4,oxide,V,,,,,,rejected_oxidation_state,,,,,
+NaFe3O4,Na1O4,Fe->slot3.0,1,mp-754800_Na,NaNi3O4,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+NaCr3O4,Na1O4,Cr->slot3.0,1,mp-754800_Na,NaNi3O4,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu3O4,Na1O4,Cu->slot3.0,1,mp-754800_Na,NaNi3O4,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo3O4,Na1O4,Co->slot3.0,1,mp-754800_Na,NaNi3O4,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi3O4,Na1O4,Ti->slot3.0,1,mp-754800_Na,NaNi3O4,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn(FeO2)2,Na1O4,Fe/Mn mix slot3.0,1,mp-754800_Na,NaNi3O4,other,Fe,"{""Mn"": 3, ""Fe"": 2}",1.0,1.0,1.0,3.0,ok,1.0,105.67765062913212,105.67765062913212,105.67765062913212,Mn(FeO2)2
+NaFe2NiO4,Na1O4,Fe/Ni mix slot3.0,1,mp-754800_Na,NaNi3O4,other,Fe,"{""Fe"": 2, ""Ni"": 3}",1.0,1.0,1.0,2.0,ok,1.0,104.13568417043683,104.13568417043683,104.13568417043683,Fe2NiO4
+NaMn2NiO4,Na1O4,Mn/Ni mix slot3.0,1,mp-754800_Na,NaNi3O4,other,Mn,"{""Mn"": 2, ""Ni"": 3}",1.0,1.0,1.0,4.0,ok,1.0,104.87482597788345,104.87482597788345,104.87482597788345,Mn2NiO4
+NaCo(NiO2)2,Na1O4,Ni/Co mix slot3.0,1,mp-754800_Na,NaNi3O4,other,Ni,"{""Co"": 3, ""Ni"": 2}",1.0,1.0,1.0,2.0,ok,1.0,101.78781447200184,101.78781447200184,101.78781447200184,Co(NiO2)2
+NaFe2CoO4,Na1O4,Fe/Co mix slot3.0,1,mp-754800_Na,NaNi3O4,other,Fe,"{""Fe"": 2, ""Co"": 3}",1.0,1.0,1.0,2.0,ok,1.0,104.03875019393071,104.03875019393071,104.03875019393071,Fe2CoO4
+Na3Mn2O5,Na3O5,Mn->slot2.0,1,mp-755035_Na,Na3Ni2O5,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3V2O5,Na3O5,V->slot2.0,1,mp-755035_Na,Na3Ni2O5,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na3Fe2O5,Na3O5,Fe->slot2.0,1,mp-755035_Na,Na3Ni2O5,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Cr2O5,Na3O5,Cr->slot2.0,1,mp-755035_Na,Na3Ni2O5,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na3Cu2O5,Na3O5,Cu->slot2.0,1,mp-755035_Na,Na3Ni2O5,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3Co2O5,Na3O5,Co->slot2.0,1,mp-755035_Na,Na3Ni2O5,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na3Ti2O5,Na3O5,Ti->slot2.0,1,mp-755035_Na,Na3Ni2O5,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na3MnFeO5,Na3O5,Fe/Mn mix slot2.0,1,mp-755035_Na,Na3Ni2O5,other,Mn,"{""Mn"": 4, ""Fe"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3FeNiO5,Na3O5,Fe/Ni mix slot2.0,1,mp-755035_Na,Na3Ni2O5,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3MnNiO5,Na3O5,Mn/Ni mix slot2.0,1,mp-755035_Na,Na3Ni2O5,other,Mn,"{""Mn"": 4, ""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3CoNiO5,Na3O5,Ni/Co mix slot2.0,1,mp-755035_Na,Na3Ni2O5,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na3FeCoO5,Na3O5,Fe/Co mix slot2.0,1,mp-755035_Na,Na3Ni2O5,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Mn16O32,Na5O32,Mn->slot16.0,1,mp-757229_Na,Na5Ti16O32,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5V16O32,Na5O32,V->slot16.0,1,mp-757229_Na,Na5Ti16O32,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na5(FeO2)16,Na5O32,Fe->slot16.0,1,mp-757229_Na,Na5Ti16O32,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5(NiO2)16,Na5O32,Ni->slot16.0,1,mp-757229_Na,Na5Ti16O32,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Cr16O32,Na5O32,Cr->slot16.0,1,mp-757229_Na,Na5Ti16O32,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na5(CuO2)16,Na5O32,Cu->slot16.0,1,mp-757229_Na,Na5Ti16O32,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na5(CoO2)16,Na5O32,Co->slot16.0,1,mp-757229_Na,Na5Ti16O32,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na5Mn8(FeO4)8,Na5O32,Fe/Mn mix slot16.0,1,mp-757229_Na,Na5Ti16O32,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5Fe8(NiO4)8,Na5O32,Fe/Ni mix slot16.0,1,mp-757229_Na,Na5Ti16O32,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Mn8(NiO4)8,Na5O32,Mn/Ni mix slot16.0,1,mp-757229_Na,Na5Ti16O32,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5Co8(NiO4)8,Na5O32,Ni/Co mix slot16.0,1,mp-757229_Na,Na5Ti16O32,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Fe8(CoO4)8,Na5O32,Fe/Co mix slot16.0,1,mp-757229_Na,Na5Ti16O32,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na13Mn24O54,Na13O54,Mn->slot24.0,1,mp-757603_Na,Na13Ti24O54,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na13V24O54,Na13O54,V->slot24.0,1,mp-757603_Na,Na13Ti24O54,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na13(Fe4O9)6,Na13O54,Fe->slot24.0,1,mp-757603_Na,Na13Ti24O54,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na13(Ni4O9)6,Na13O54,Ni->slot24.0,1,mp-757603_Na,Na13Ti24O54,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na13Cr24O54,Na13O54,Cr->slot24.0,1,mp-757603_Na,Na13Ti24O54,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na13(Cu4O9)6,Na13O54,Cu->slot24.0,1,mp-757603_Na,Na13Ti24O54,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na13(Co4O9)6,Na13O54,Co->slot24.0,1,mp-757603_Na,Na13Ti24O54,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na13Mn12(Fe2O9)6,Na13O54,Fe/Mn mix slot24.0,1,mp-757603_Na,Na13Ti24O54,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na13Fe12(Ni2O9)6,Na13O54,Fe/Ni mix slot24.0,1,mp-757603_Na,Na13Ti24O54,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na13Mn12(Ni2O9)6,Na13O54,Mn/Ni mix slot24.0,1,mp-757603_Na,Na13Ti24O54,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na13Co12(Ni2O9)6,Na13O54,Ni/Co mix slot24.0,1,mp-757603_Na,Na13Ti24O54,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na13Fe12(Co2O9)6,Na13O54,Fe/Co mix slot24.0,1,mp-757603_Na,Na13Ti24O54,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn6O8,Na1O8,Mn->slot6.0,1,mp-758835_Na,Na(Cu3O4)2,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV6O8,Na1O8,V->slot6.0,1,mp-758835_Na,Na(Cu3O4)2,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na(Fe3O4)2,Na1O8,Fe->slot6.0,1,mp-758835_Na,Na(Cu3O4)2,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na(Ni3O4)2,Na1O8,Ni->slot6.0,1,mp-758835_Na,Na(Cu3O4)2,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr6O8,Na1O8,Cr->slot6.0,1,mp-758835_Na,Na(Cu3O4)2,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na(Co3O4)2,Na1O8,Co->slot6.0,1,mp-758835_Na,Na(Cu3O4)2,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi6O8,Na1O8,Ti->slot6.0,1,mp-758835_Na,Na(Cu3O4)2,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn3Fe3O8,Na1O8,Fe/Mn mix slot6.0,1,mp-758835_Na,Na(Cu3O4)2,other,Mn,"{""Mn"": 2, ""Fe"": 3}",1.0,1.0,1.0,6.0,ok,1.0,55.45125185066207,55.45125185066207,55.45125185066207,Mn3Fe3O8
+NaFe3Ni3O8,Na1O8,Fe/Ni mix slot6.0,1,mp-758835_Na,Na(Cu3O4)2,other,Fe,"{""Fe"": 3, ""Ni"": 2}",1.0,1.0,1.0,3.0,ok,1.0,54.18817624640108,54.18817624640108,54.18817624640108,Fe3Ni3O8
+NaMn3Ni3O8,Na1O8,Mn/Ni mix slot6.0,1,mp-758835_Na,Na(Cu3O4)2,other,Mn,"{""Mn"": 3, ""Ni"": 2}",1.0,1.0,1.0,6.0,ok,1.0,54.487921958163604,54.487921958163604,54.487921958163604,Mn3Ni3O8
+NaCo3Ni3O8,Na1O8,Ni/Co mix slot6.0,1,mp-758835_Na,Na(Cu3O4)2,other,Ni,"{""Co"": 3, ""Ni"": 2}",1.0,1.0,1.0,3.0,ok,1.0,53.19181569415895,53.19181569415895,53.19181569415895,Co3Ni3O8
+NaFe3Co3O8,Na1O8,Fe/Co mix slot6.0,1,mp-758835_Na,Na(Cu3O4)2,other,Fe,"{""Fe"": 3, ""Co"": 2}",1.0,1.0,1.0,3.0,ok,1.0,54.10947521222592,54.10947521222592,54.10947521222592,Fe3Co3O8
+Na7Mn11O24,Na7O24,Mn->slot11.0,1,mp-759333_Na,Na7Ti11O24,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7V11O24,Na7O24,V->slot11.0,1,mp-759333_Na,Na7Ti11O24,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na7Fe11O24,Na7O24,Fe->slot11.0,1,mp-759333_Na,Na7Ti11O24,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Ni11O24,Na7O24,Ni->slot11.0,1,mp-759333_Na,Na7Ti11O24,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na7Cr11O24,Na7O24,Cr->slot11.0,1,mp-759333_Na,Na7Ti11O24,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na7Cu11O24,Na7O24,Cu->slot11.0,1,mp-759333_Na,Na7Ti11O24,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na7Co11O24,Na7O24,Co->slot11.0,1,mp-759333_Na,Na7Ti11O24,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na7Mn(Fe5O12)2,Na7O24,Fe/Mn mix slot11.0,1,mp-759333_Na,Na7Ti11O24,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Fe10NiO24,Na7O24,Fe/Ni mix slot11.0,1,mp-759333_Na,Na7Ti11O24,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Mn10NiO24,Na7O24,Mn/Ni mix slot11.0,1,mp-759333_Na,Na7Ti11O24,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7Co(Ni5O12)2,Na7O24,Ni/Co mix slot11.0,1,mp-759333_Na,Na7Ti11O24,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na7Fe10CoO24,Na7O24,Fe/Co mix slot11.0,1,mp-759333_Na,Na7Ti11O24,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9V15O32,Na9O32,V->slot15.0,1,mp-759832_Na,Na9Mn15O32,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na9Fe15O32,Na9O32,Fe->slot15.0,1,mp-759832_Na,Na9Mn15O32,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9Ni15O32,Na9O32,Ni->slot15.0,1,mp-759832_Na,Na9Mn15O32,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na9Cr15O32,Na9O32,Cr->slot15.0,1,mp-759832_Na,Na9Mn15O32,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na9Cu15O32,Na9O32,Cu->slot15.0,1,mp-759832_Na,Na9Mn15O32,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na9Co15O32,Na9O32,Co->slot15.0,1,mp-759832_Na,Na9Mn15O32,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na9Ti15O32,Na9O32,Ti->slot15.0,1,mp-759832_Na,Na9Mn15O32,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na9Mn(Fe7O16)2,Na9O32,Fe/Mn mix slot15.0,1,mp-759832_Na,Na9Mn15O32,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9Fe14NiO32,Na9O32,Fe/Ni mix slot15.0,1,mp-759832_Na,Na9Mn15O32,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9Mn14NiO32,Na9O32,Mn/Ni mix slot15.0,1,mp-759832_Na,Na9Mn15O32,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na9Co(Ni7O16)2,Na9O32,Ni/Co mix slot15.0,1,mp-759832_Na,Na9Mn15O32,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na9Fe14CoO32,Na9O32,Fe/Co mix slot15.0,1,mp-759832_Na,Na9Mn15O32,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn4O8,Na1O8,Mn->slot4.0,1,mp-760012_Na,NaCr4O8,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV4O8,Na1O8,V->slot4.0,1,mp-760012_Na,NaCr4O8,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na(FeO2)4,Na1O8,Fe->slot4.0,1,mp-760012_Na,NaCr4O8,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na(NiO2)4,Na1O8,Ni->slot4.0,1,mp-760012_Na,NaCr4O8,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na(CuO2)4,Na1O8,Cu->slot4.0,1,mp-760012_Na,NaCr4O8,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na(CoO2)4,Na1O8,Co->slot4.0,1,mp-760012_Na,NaCr4O8,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi4O8,Na1O8,Ti->slot4.0,1,mp-760012_Na,NaCr4O8,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn2(FeO4)2,Na1O8,Fe/Mn mix slot4.0,1,mp-760012_Na,NaCr4O8,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaFe2(NiO4)2,Na1O8,Fe/Ni mix slot4.0,1,mp-760012_Na,NaCr4O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn2(NiO4)2,Na1O8,Mn/Ni mix slot4.0,1,mp-760012_Na,NaCr4O8,other,Mn,,,,,,rejected_oxidation_state,,,,,
+NaCo2(NiO4)2,Na1O8,Ni/Co mix slot4.0,1,mp-760012_Na,NaCr4O8,other,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe2(CoO4)2,Na1O8,Fe/Co mix slot4.0,1,mp-760012_Na,NaCr4O8,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Mn24O58,Na3O58,Mn->slot24.0,1,mp-760173_Na,Na3V24O58,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3(Fe12O29)2,Na3O58,Fe->slot24.0,1,mp-760173_Na,Na3V24O58,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3(Ni12O29)2,Na3O58,Ni->slot24.0,1,mp-760173_Na,Na3V24O58,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na3Cr24O58,Na3O58,Cr->slot24.0,1,mp-760173_Na,Na3V24O58,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na3(Cu12O29)2,Na3O58,Cu->slot24.0,1,mp-760173_Na,Na3V24O58,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3(Co12O29)2,Na3O58,Co->slot24.0,1,mp-760173_Na,Na3V24O58,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na3Ti24O58,Na3O58,Ti->slot24.0,1,mp-760173_Na,Na3V24O58,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na3Mn12(Fe6O29)2,Na3O58,Fe/Mn mix slot24.0,1,mp-760173_Na,Na3V24O58,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3Fe12(Ni6O29)2,Na3O58,Fe/Ni mix slot24.0,1,mp-760173_Na,Na3V24O58,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Mn12(Ni6O29)2,Na3O58,Mn/Ni mix slot24.0,1,mp-760173_Na,Na3V24O58,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na3Co12(Ni6O29)2,Na3O58,Ni/Co mix slot24.0,1,mp-760173_Na,Na3V24O58,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na3Fe12(Co6O29)2,Na3O58,Fe/Co mix slot24.0,1,mp-760173_Na,Na3V24O58,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na8Mn9O18,Na8O18,Mn->slot9.0,1,mp-760204_Na,Na8(NiO2)9,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na8V9O18,Na8O18,V->slot9.0,1,mp-760204_Na,Na8(NiO2)9,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na8(FeO2)9,Na8O18,Fe->slot9.0,1,mp-760204_Na,Na8(NiO2)9,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na8Cr9O18,Na8O18,Cr->slot9.0,1,mp-760204_Na,Na8(NiO2)9,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na8(CuO2)9,Na8O18,Cu->slot9.0,1,mp-760204_Na,Na8(NiO2)9,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na8(CoO2)9,Na8O18,Co->slot9.0,1,mp-760204_Na,Na8(NiO2)9,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na8Ti9O18,Na8O18,Ti->slot9.0,1,mp-760204_Na,Na8(NiO2)9,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na8Mn(Fe4O9)2,Na8O18,Fe/Mn mix slot9.0,1,mp-760204_Na,Na8(NiO2)9,other,Fe,"{""Mn"": 4, ""Fe"": 3}",8.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na8Fe8NiO18,Na8O18,Fe/Ni mix slot9.0,1,mp-760204_Na,Na8(NiO2)9,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na8Mn8NiO18,Na8O18,Mn/Ni mix slot9.0,1,mp-760204_Na,Na8(NiO2)9,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na8Co(Ni4O9)2,Na8O18,Ni/Co mix slot9.0,1,mp-760204_Na,Na8(NiO2)9,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na8Fe8CoO18,Na8O18,Fe/Co mix slot9.0,1,mp-760204_Na,Na8(NiO2)9,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Mn36O88,Na5O88,Mn->slot36.0,1,mp-761084_Na,Na5V36O88,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5(Fe9O22)4,Na5O88,Fe->slot36.0,1,mp-761084_Na,Na5V36O88,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5(Ni9O22)4,Na5O88,Ni->slot36.0,1,mp-761084_Na,Na5V36O88,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Cr36O88,Na5O88,Cr->slot36.0,1,mp-761084_Na,Na5V36O88,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na5(Cu9O22)4,Na5O88,Cu->slot36.0,1,mp-761084_Na,Na5V36O88,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na5(Co9O22)4,Na5O88,Co->slot36.0,1,mp-761084_Na,Na5V36O88,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na5Ti36O88,Na5O88,Ti->slot36.0,1,mp-761084_Na,Na5V36O88,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na5Mn18(Fe9O44)2,Na5O88,Fe/Mn mix slot36.0,1,mp-761084_Na,Na5V36O88,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5Fe18(Ni9O44)2,Na5O88,Fe/Ni mix slot36.0,1,mp-761084_Na,Na5V36O88,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Mn18(Ni9O44)2,Na5O88,Mn/Ni mix slot36.0,1,mp-761084_Na,Na5V36O88,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5Co18(Ni9O44)2,Na5O88,Ni/Co mix slot36.0,1,mp-761084_Na,Na5V36O88,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Fe18(Co9O44)2,Na5O88,Fe/Co mix slot36.0,1,mp-761084_Na,Na5V36O88,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9V21O40,Na9O40,V->slot21.0,1,mp-761085_Na,Na9Mn21O40,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na9Fe21O40,Na9O40,Fe->slot21.0,1,mp-761085_Na,Na9Mn21O40,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9Ni21O40,Na9O40,Ni->slot21.0,1,mp-761085_Na,Na9Mn21O40,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na9Cr21O40,Na9O40,Cr->slot21.0,1,mp-761085_Na,Na9Mn21O40,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na9Cu21O40,Na9O40,Cu->slot21.0,1,mp-761085_Na,Na9Mn21O40,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na9Co21O40,Na9O40,Co->slot21.0,1,mp-761085_Na,Na9Mn21O40,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na9Ti21O40,Na9O40,Ti->slot21.0,1,mp-761085_Na,Na9Mn21O40,oxide,Ti,,,,,,rejected_oxidation_state,,,,,
+Na9Mn(FeO2)20,Na9O40,Fe/Mn mix slot21.0,1,mp-761085_Na,Na9Mn21O40,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9Fe20NiO40,Na9O40,Fe/Ni mix slot21.0,1,mp-761085_Na,Na9Mn21O40,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na9Mn20NiO40,Na9O40,Mn/Ni mix slot21.0,1,mp-761085_Na,Na9Mn21O40,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na9Co(NiO2)20,Na9O40,Ni/Co mix slot21.0,1,mp-761085_Na,Na9Mn21O40,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na9Fe20CoO40,Na9O40,Fe/Co mix slot21.0,1,mp-761085_Na,Na9Mn21O40,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na(Mn3S4)2,Na1S8,Mn->slot6.0,1,mp-799_Na,Na(V3S4)2,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na(Fe3S4)2,Na1S8,Fe->slot6.0,1,mp-799_Na,Na(V3S4)2,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na(Ni3S4)2,Na1S8,Ni->slot6.0,1,mp-799_Na,Na(V3S4)2,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na(Cr3S4)2,Na1S8,Cr->slot6.0,1,mp-799_Na,Na(V3S4)2,other,Cr,,,,,,rejected_oxidation_state,,,,,
+Na(Cu3S4)2,Na1S8,Cu->slot6.0,1,mp-799_Na,Na(V3S4)2,other,Cu,,,,,,rejected_oxidation_state,,,,,
+Na(Co3S4)2,Na1S8,Co->slot6.0,1,mp-799_Na,Na(V3S4)2,other,Co,,,,,,rejected_oxidation_state,,,,,
+Na(Ti3S4)2,Na1S8,Ti->slot6.0,1,mp-799_Na,Na(V3S4)2,other,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn3Fe3S8,Na1S8,Fe/Mn mix slot6.0,1,mp-799_Na,Na(V3S4)2,other,Mn,"{""Mn"": 2, ""Fe"": 3}",1.0,1.0,1.0,6.0,ok,1.0,43.80336864751993,43.80336864751993,43.80336864751993,Mn3Fe3S8
+NaFe3Ni3S8,Na1S8,Fe/Ni mix slot6.0,1,mp-799_Na,Na(V3S4)2,other,Fe,"{""Fe"": 3, ""Ni"": 2}",1.0,1.0,1.0,3.0,ok,1.0,43.011406163698844,43.011406163698844,43.011406163698844,Fe3Ni3S8
+NaMn3Ni3S8,Na1S8,Mn/Ni mix slot6.0,1,mp-799_Na,Na(V3S4)2,other,Mn,"{""Mn"": 3, ""Ni"": 2}",1.0,1.0,1.0,6.0,ok,1.0,43.20003842583936,43.20003842583936,43.20003842583936,Mn3Ni3S8
+NaCo3Ni3S8,Na1S8,Ni/Co mix slot6.0,1,mp-799_Na,Na(V3S4)2,other,Ni,"{""Co"": 3, ""Ni"": 2}",1.0,1.0,1.0,3.0,ok,1.0,42.3812837562742,42.3812837562742,42.3812837562742,Co3Ni3S8
+NaFe3Co3S8,Na1S8,Fe/Co mix slot6.0,1,mp-799_Na,Na(V3S4)2,other,Fe,"{""Fe"": 3, ""Co"": 2}",1.0,1.0,1.0,3.0,ok,1.0,42.961807637703075,42.961807637703075,42.961807637703075,Fe3Co3S8
+Na5Mn12O24,Na5O24,Mn->slot12.0,1,mp-9173_Na,Na5Ti12O24,oxide,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5V12O24,Na5O24,V->slot12.0,1,mp-9173_Na,Na5Ti12O24,oxide,V,,,,,,rejected_oxidation_state,,,,,
+Na5(FeO2)12,Na5O24,Fe->slot12.0,1,mp-9173_Na,Na5Ti12O24,oxide,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5(NiO2)12,Na5O24,Ni->slot12.0,1,mp-9173_Na,Na5Ti12O24,oxide,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Cr12O24,Na5O24,Cr->slot12.0,1,mp-9173_Na,Na5Ti12O24,oxide,Cr,,,,,,rejected_oxidation_state,,,,,
+Na5(CuO2)12,Na5O24,Cu->slot12.0,1,mp-9173_Na,Na5Ti12O24,oxide,Cu,,,,,,rejected_oxidation_state,,,,,
+Na5(CoO2)12,Na5O24,Co->slot12.0,1,mp-9173_Na,Na5Ti12O24,oxide,Co,,,,,,rejected_oxidation_state,,,,,
+Na5Mn6(FeO4)6,Na5O24,Fe/Mn mix slot12.0,1,mp-9173_Na,Na5Ti12O24,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5Fe6(NiO4)6,Na5O24,Fe/Ni mix slot12.0,1,mp-9173_Na,Na5Ti12O24,other,Fe,,,,,,rejected_oxidation_state,,,,,
+Na5Mn6(NiO4)6,Na5O24,Mn/Ni mix slot12.0,1,mp-9173_Na,Na5Ti12O24,other,Mn,,,,,,rejected_oxidation_state,,,,,
+Na5Co6(NiO4)6,Na5O24,Ni/Co mix slot12.0,1,mp-9173_Na,Na5Ti12O24,other,Ni,,,,,,rejected_oxidation_state,,,,,
+Na5Fe6(CoO4)6,Na5O24,Fe/Co mix slot12.0,1,mp-9173_Na,Na5Ti12O24,other,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNi3P3O13,Na1O13P3,Ni->slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr3P3O13,Na1O13P3,Cr->slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu3P3O13,Na1O13P3,Cu->slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo3P3O13,Na1O13P3,Co->slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+NaMnFe2P3O13,Na1O13P3,Fe/Mn mix slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Fe,"{""Mn"": 4, ""Fe"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaFe2NiP3O13,Na1O13P3,Fe/Ni mix slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn2NiP3O13,Na1O13P3,Mn/Ni mix slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Mn,"{""Mn"": 4, ""Ni"": 2}",1.0,1.0,1.0,1.0,ok,1.0,54.422262757315046,54.422262757315046,54.422262757315046,Mn2NiP3O13
+NaCoNi2P3O13,Na1O13P3,Ni/Co mix slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe2CoP3O13,Na1O13P3,Fe/Co mix slot3.0,4,mp-1012742_Na,NaMn3P3O13;NaV3P3O13;NaTi3P3O13;NaFe3P3O13,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaFe2P2O9,Na1O9P2,Fe->slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaCu2P2O9,Na1O9P2,Cu->slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo2P2O9,Na1O9P2,Co->slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi2P2O9,Na1O9P2,Ti->slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMnFeP2O9,Na1O9P2,Fe/Mn mix slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Mn,"{""Mn"": 4, ""Fe"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaFeNiP2O9,Na1O9P2,Fe/Ni mix slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMnNiP2O9,Na1O9P2,Mn/Ni mix slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Mn,"{""Mn"": 4, ""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCoNiP2O9,Na1O9P2,Ni/Co mix slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFeCoP2O9,Na1O9P2,Fe/Co mix slot2.0,3,mp-1040460_Na,NaCr2P2O9;NaMn2P2O9;NaV2P2O9,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaV6P7O24,Na1O24P7,V->slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+NaFe6P7O24,Na1O24P7,Fe->slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Fe,"{""Fe"": 2}",1.0,1.0,1.0,6.0,ok,1.0,27.951352163470506,27.951352163470506,27.951352163470506,Fe6P7O24
+NaNi6P7O24,Na1O24P7,Ni->slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Ni,"{""Ni"": 2}",1.0,1.0,1.0,6.0,ok,1.0,27.461881637807302,27.461881637807302,27.461881637807302,Ni6P7O24
+NaCr6P7O24,Na1O24P7,Cr->slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu6P7O24,Na1O24P7,Cu->slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Cu,"{""Cu"": 2}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCo6P7O24,Na1O24P7,Co->slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Co,"{""Co"": 2}",1.0,1.0,1.0,6.0,ok,1.0,27.42145632535126,27.42145632535126,27.42145632535126,Co6P7O24
+NaTi6P7O24,Na1O24P7,Ti->slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn3Fe3P7O24,Na1O24P7,Fe/Mn mix slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Mn,"{""Mn"": 2, ""Fe"": 2}",1.0,1.0,1.0,9.0,ok,1.0,28.030892595966908,28.030892595966908,28.030892595966908,Mn3Fe3P7O24
+NaFe3Ni3P7O24,Na1O24P7,Fe/Ni mix slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",1.0,1.0,1.0,6.0,ok,1.0,27.704455130073846,27.704455130073846,27.704455130073846,Fe3Ni3P7O24
+NaMn3Ni3P7O24,Na1O24P7,Mn/Ni mix slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",1.0,1.0,1.0,9.0,ok,1.0,27.782594627606006,27.782594627606006,27.782594627606006,Mn3Ni3P7O24
+NaCo3Ni3P7O24,Na1O24P7,Ni/Co mix slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",1.0,1.0,1.0,6.0,ok,1.0,27.44165409358278,27.44165409358278,27.44165409358278,Co3Ni3P7O24
+NaFe3Co3P7O24,Na1O24P7,Fe/Co mix slot6.0,1,mp-16381_Na,NaMn6P7O24,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",1.0,1.0,1.0,6.0,ok,1.0,27.683868797799825,27.683868797799825,27.683868797799825,Fe3Co3P7O24
+NaNiP2O7,Na1O7P2,Ni->slot1.0,8,mp-17142_Na,NaCrP2O7;NaTiP2O7;NaVP2O7;NaFeP2O7;NaFeP2O7;NaVP2O7;NaTiP2O7;NaMnP2O7,polyanionic,Ni,"{""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCuP2O7,Na1O7P2,Cu->slot1.0,8,mp-17142_Na,NaCrP2O7;NaTiP2O7;NaVP2O7;NaFeP2O7;NaFeP2O7;NaVP2O7;NaTiP2O7;NaMnP2O7,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCoP2O7,Na1O7P2,Co->slot1.0,8,mp-17142_Na,NaCrP2O7;NaTiP2O7;NaVP2O7;NaFeP2O7;NaFeP2O7;NaVP2O7;NaTiP2O7;NaMnP2O7,polyanionic,Co,"{""Co"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaVAsO4,As1Na1O4,V->slot1.0,1,mp-17876_Na,NaMnAsO4,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+NaFeAsO4,As1Na1O4,Fe->slot1.0,1,mp-17876_Na,NaMnAsO4,polyanionic,Fe,"{""Fe"": 2}",1.0,1.0,1.0,1.0,ok,1.0,123.0814815135775,123.0814815135775,123.0814815135775,FeAsO4
+NaNiAsO4,As1Na1O4,Ni->slot1.0,1,mp-17876_Na,NaMnAsO4,polyanionic,Ni,"{""Ni"": 2}",1.0,1.0,1.0,1.0,ok,1.0,121.4922633511094,121.4922633511094,121.4922633511094,NiAsO4
+NaCrAsO4,As1Na1O4,Cr->slot1.0,1,mp-17876_Na,NaMnAsO4,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCuAsO4,As1Na1O4,Cu->slot1.0,1,mp-17876_Na,NaMnAsO4,polyanionic,Cu,"{""Cu"": 2}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCoAsO4,As1Na1O4,Co->slot1.0,1,mp-17876_Na,NaMnAsO4,polyanionic,Co,"{""Co"": 2}",1.0,1.0,1.0,1.0,ok,1.0,121.36034453304646,121.36034453304646,121.36034453304646,CoAsO4
+NaTiAsO4,As1Na1O4,Ti->slot1.0,1,mp-17876_Na,NaMnAsO4,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+NaVPO4,Na1O4P1,V->slot1.0,13,mp-17967_Na,NaMnPO4;NaCoPO4;NaFePO4;NaFePO4;NaFePO4;NaNiPO4;NaMnPO4;NaCoPO4;NaNiPO4;NaCuPO4;NaCoPO4;NaCoPO4;NaCoPO4,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+NaCrPO4,Na1O4P1,Cr->slot1.0,13,mp-17967_Na,NaMnPO4;NaCoPO4;NaFePO4;NaFePO4;NaFePO4;NaNiPO4;NaMnPO4;NaCoPO4;NaNiPO4;NaCuPO4;NaCoPO4;NaCoPO4;NaCoPO4,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaTiPO4,Na1O4P1,Ti->slot1.0,13,mp-17967_Na,NaMnPO4;NaCoPO4;NaFePO4;NaFePO4;NaFePO4;NaNiPO4;NaMnPO4;NaCoPO4;NaNiPO4;NaCuPO4;NaCoPO4;NaCoPO4;NaCoPO4,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na4Mn2(PO4)3,Na4O12P3,Mn->slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na4V2(PO4)3,Na4O12P3,V->slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na4Ni2(PO4)3,Na4O12P3,Ni->slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na4Cr2(PO4)3,Na4O12P3,Cr->slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na4Cu2(PO4)3,Na4O12P3,Cu->slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na4Co2(PO4)3,Na4O12P3,Co->slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+Na4Ti2(PO4)3,Na4O12P3,Ti->slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na4MnFe(PO4)3,Na4O12P3,Fe/Mn mix slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Mn,"{""Mn"": 2, ""Fe"": 3}",4.0,2.0,0.5,2.0,ok,1.0,54.95978662461583,109.91957324923166,219.83914649846332,Na2MnFe(PO4)3
+Na4FeNi(PO4)3,Na4O12P3,Fe/Ni mix slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Fe,"{""Fe"": 3, ""Ni"": 2}",4.0,1.0,0.25,1.0,ok,1.0,54.539785295812564,54.539785295812564,218.15914118325026,Na3FeNi(PO4)3
+Na4MnNi(PO4)3,Na4O12P3,Mn/Ni mix slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Mn,"{""Mn"": 3, ""Ni"": 2}",4.0,2.0,0.5,2.0,ok,2.0,109.28126138169763,109.28126138169763,218.56252276339526,Na2MnNi(PO4)3
+Na4CoNi(PO4)3,Na4O12P3,Ni/Co mix slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Ni,"{""Co"": 3, ""Ni"": 2}",4.0,1.0,0.25,1.0,ok,1.0,54.19917948259247,54.19917948259247,216.79671793036988,Na3CoNi(PO4)3
+Na4FeCo(PO4)3,Na4O12P3,Fe/Co mix slot2.0,1,mp-18493_Na,Na4Fe2(PO4)3,polyanionic,Fe,"{""Fe"": 3, ""Co"": 2}",4.0,1.0,0.25,1.0,ok,1.0,54.51318439743405,54.51318439743405,218.0527375897362,Na3FeCo(PO4)3
+NaMnPO5,Na1O5P1,Mn->slot1.0,3,mp-19000_Na,NaVPO5;NaVPO5;NaVPO5,polyanionic,Mn,"{""Mn"": 4}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaFePO5,Na1O5P1,Fe->slot1.0,3,mp-19000_Na,NaVPO5;NaVPO5;NaVPO5,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaNiPO5,Na1O5P1,Ni->slot1.0,3,mp-19000_Na,NaVPO5;NaVPO5;NaVPO5,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCrPO5,Na1O5P1,Cr->slot1.0,3,mp-19000_Na,NaVPO5;NaVPO5;NaVPO5,polyanionic,Cr,"{""Cr"": 4}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCuPO5,Na1O5P1,Cu->slot1.0,3,mp-19000_Na,NaVPO5;NaVPO5;NaVPO5,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCoPO5,Na1O5P1,Co->slot1.0,3,mp-19000_Na,NaVPO5;NaVPO5;NaVPO5,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+NaTiPO5,Na1O5P1,Ti->slot1.0,3,mp-19000_Na,NaVPO5;NaVPO5;NaVPO5,polyanionic,Ti,"{""Ti"": 4}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaSi2NiO6,Na1O6Si2,Ni->slot1.0,5,mp-19287_Na,NaV(SiO3)2;NaMn(SiO3)2;NaCr(SiO3)2;NaFe(SiO3)2;NaTi(SiO3)2,polyanionic,Ni,"{""Ni"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCu(SiO3)2,Na1O6Si2,Cu->slot1.0,5,mp-19287_Na,NaV(SiO3)2;NaMn(SiO3)2;NaCr(SiO3)2;NaFe(SiO3)2;NaTi(SiO3)2,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo(SiO3)2,Na1O6Si2,Co->slot1.0,5,mp-19287_Na,NaV(SiO3)2;NaMn(SiO3)2;NaCr(SiO3)2;NaFe(SiO3)2;NaTi(SiO3)2,polyanionic,Co,"{""Co"": 3}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Mn7(PO4)6,Na4O24P6,Mn->slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Mn,"{""Mn"": 2}",4.0,4.0,1.0,14.0,ok,4.0,102.45669174734418,102.45669174734418,102.45669174734418,Mn7(PO4)6
+Na4V7(PO4)6,Na4O24P6,V->slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na4Fe7(PO4)6,Na4O24P6,Fe->slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Fe,"{""Fe"": 2}",4.0,4.0,1.0,7.0,ok,4.0,101.83879123217977,101.83879123217977,101.83879123217977,Fe7(PO4)6
+Na4Cr7(PO4)6,Na4O24P6,Cr->slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na4Cu7(PO4)6,Na4O24P6,Cu->slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Cu,"{""Cu"": 2}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Co7(PO4)6,Na4O24P6,Co->slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Co,"{""Co"": 2}",4.0,4.0,1.0,7.0,ok,4.0,99.78960001171775,99.78960001171775,99.78960001171775,Co7(PO4)6
+Na4Ti7(PO4)6,Na4O24P6,Ti->slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na4MnFe6(PO4)6,Na4O24P6,Fe/Mn mix slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Fe,"{""Mn"": 2, ""Fe"": 2}",4.0,4.0,1.0,8.0,ok,4.0,101.92660603931793,101.92660603931793,101.92660603931793,MnFe6(PO4)6
+Na4Fe6Ni(PO4)6,Na4O24P6,Fe/Ni mix slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",4.0,4.0,1.0,7.0,ok,4.0,101.56397958464058,101.56397958464058,101.56397958464058,Fe6Ni(PO4)6
+Na4Mn6Ni(PO4)6,Na4O24P6,Mn/Ni mix slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",4.0,4.0,1.0,13.0,ok,4.0,102.09029046969455,102.09029046969455,102.09029046969455,Mn6Ni(PO4)6
+Na4CoNi6(PO4)6,Na4O24P6,Ni/Co mix slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",4.0,4.0,1.0,7.0,ok,4.0,99.92342128702131,99.92342128702131,99.92342128702131,CoNi6(PO4)6
+Na4Fe6Co(PO4)6,Na4O24P6,Fe/Co mix slot7.0,1,mp-19470_Na,Na4Ni7(PO4)6,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",4.0,4.0,1.0,7.0,ok,4.0,101.54091200089785,101.54091200089785,101.54091200089785,Fe6Co(PO4)6
+Na2Mn(PO4)2,Na2O8P2,Mn->slot1.0,1,mp-19482_Na,Na2V(PO4)2,polyanionic,Mn,"{""Mn"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Fe(PO4)2,Na2O8P2,Fe->slot1.0,1,mp-19482_Na,Na2V(PO4)2,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Ni(PO4)2,Na2O8P2,Ni->slot1.0,1,mp-19482_Na,Na2V(PO4)2,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Cr(PO4)2,Na2O8P2,Cr->slot1.0,1,mp-19482_Na,Na2V(PO4)2,polyanionic,Cr,"{""Cr"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Cu(PO4)2,Na2O8P2,Cu->slot1.0,1,mp-19482_Na,Na2V(PO4)2,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2Co(PO4)2,Na2O8P2,Co->slot1.0,1,mp-19482_Na,Na2V(PO4)2,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+Na2Ti(PO4)2,Na2O8P2,Ti->slot1.0,1,mp-19482_Na,Na2V(PO4)2,polyanionic,Ti,"{""Ti"": 4}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaMn4(PO4)3,Na1O12P3,Mn->slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Mn,"{""Mn"": 2}",1.0,1.0,1.0,8.0,ok,1.0,50.79347027694334,50.79347027694334,50.79347027694334,Mn4(PO4)3
+NaV4(PO4)3,Na1O12P3,V->slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+NaFe4(PO4)3,Na1O12P3,Fe->slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Fe,"{""Fe"": 2}",1.0,1.0,1.0,4.0,ok,1.0,50.44663201805631,50.44663201805631,50.44663201805631,Fe4(PO4)3
+NaCr4(PO4)3,Na1O12P3,Cr->slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu4(PO4)3,Na1O12P3,Cu->slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Cu,"{""Cu"": 2}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaCo4(PO4)3,Na1O12P3,Co->slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Co,"{""Co"": 2}",1.0,1.0,1.0,4.0,ok,1.0,49.30035874171788,49.30035874171788,49.30035874171788,Co4(PO4)3
+NaTi4(PO4)3,Na1O12P3,Ti->slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn2Fe2(PO4)3,Na1O12P3,Fe/Mn mix slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Mn,"{""Mn"": 2, ""Fe"": 2}",1.0,1.0,1.0,6.0,ok,1.0,50.61945703125981,50.61945703125981,50.61945703125981,Mn2Fe2(PO4)3
+NaFe2Ni2(PO4)3,Na1O12P3,Fe/Ni mix slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",1.0,1.0,1.0,4.0,ok,1.0,49.91144630800385,49.91144630800385,49.91144630800385,Fe2Ni2(PO4)3
+NaMn2Ni2(PO4)3,Na1O12P3,Mn/Ni mix slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",1.0,1.0,1.0,6.0,ok,1.0,50.08061764081001,50.08061764081001,50.08061764081001,Mn2Ni2(PO4)3
+NaCo2Ni2(PO4)3,Na1O12P3,Ni/Co mix slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",1.0,1.0,1.0,4.0,ok,1.0,49.34388935455704,49.34388935455704,49.34388935455704,Co2Ni2(PO4)3
+NaFe2Co2(PO4)3,Na1O12P3,Fe/Co mix slot4.0,1,mp-21966_Na,NaNi4(PO4)3,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",1.0,1.0,1.0,4.0,ok,1.0,49.866909003626326,49.866909003626326,49.866909003626326,Fe2Co2(PO4)3
+Na2Mn5(Si2O7)2,Na2O14Si4,Mn->slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Mn,"{""Mn"": 2}",2.0,2.0,1.0,10.0,ok,2.0,81.5870439360295,81.5870439360295,81.5870439360295,Mn5(Si2O7)2
+Na2V5(Si2O7)2,Na2O14Si4,V->slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na2Fe5(Si2O7)2,Na2O14Si4,Fe->slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Fe,"{""Fe"": 2}",2.0,2.0,1.0,5.0,ok,2.0,81.02777325214973,81.02777325214973,81.02777325214973,Fe5(Si2O7)2
+Na2Si4Ni5O14,Na2O14Si4,Ni->slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Ni,"{""Ni"": 2}",2.0,2.0,1.0,5.0,ok,2.0,79.32012089480739,79.32012089480739,79.32012089480739,Si4Ni5O14
+Na2Cr5(Si2O7)2,Na2O14Si4,Cr->slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2Co5(Si2O7)2,Na2O14Si4,Co->slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Co,"{""Co"": 2}",2.0,2.0,1.0,5.0,ok,2.0,79.17963968933897,79.17963968933897,79.17963968933897,Co5(Si2O7)2
+Na2Ti5(Si2O7)2,Na2O14Si4,Ti->slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na2MnFe4(Si2O7)2,Na2O14Si4,Fe/Mn mix slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Fe,"{""Mn"": 2, ""Fe"": 2}",2.0,2.0,1.0,6.0,ok,2.0,81.13901314805337,81.13901314805337,81.13901314805337,MnFe4(Si2O7)2
+Na2Fe4Si4NiO14,Na2O14Si4,Fe/Ni mix slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",2.0,2.0,1.0,5.0,ok,2.0,80.68038585650554,80.68038585650554,80.68038585650554,Fe4Si4NiO14
+Na2Mn4Si4NiO14,Na2O14Si4,Mn/Ni mix slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",2.0,2.0,1.0,9.0,ok,2.0,81.1233522664771,81.1233522664771,81.1233522664771,Mn4Si4NiO14
+Na2CoSi4(Ni2O7)2,Na2O14Si4,Ni/Co mix slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",2.0,2.0,1.0,5.0,ok,2.0,79.2919847889831,79.2919847889831,79.2919847889831,CoSi4(Ni2O7)2
+Na2Fe4Co(Si2O7)2,Na2O14Si4,Fe/Co mix slot5.0,1,mp-25205_Na,Na2Cu5(Si2O7)2,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",2.0,2.0,1.0,5.0,ok,2.0,80.6512766380627,80.6512766380627,80.6512766380627,Fe4Co(Si2O7)2
+NaV(PO3)3,Na1O9P3,V->slot1.0,5,mp-25237_Na,NaMn(PO3)3;NaFe(PO3)3;NaCu(PO3)3;NaNi(PO3)3;NaCu(PO3)3,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+NaCr(PO3)3,Na1O9P3,Cr->slot1.0,5,mp-25237_Na,NaMn(PO3)3;NaFe(PO3)3;NaCu(PO3)3;NaNi(PO3)3;NaCu(PO3)3,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCo(PO3)3,Na1O9P3,Co->slot1.0,5,mp-25237_Na,NaMn(PO3)3;NaFe(PO3)3;NaCu(PO3)3;NaNi(PO3)3;NaCu(PO3)3,polyanionic,Co,"{""Co"": 2}",1.0,1.0,1.0,1.0,ok,1.0,84.05964681188553,84.05964681188553,84.05964681188553,Co(PO3)3
+NaTi(PO3)3,Na1O9P3,Ti->slot1.0,5,mp-25237_Na,NaMn(PO3)3;NaFe(PO3)3;NaCu(PO3)3;NaNi(PO3)3;NaCu(PO3)3,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMn2P3O10,Na1O10P3,Mn->slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Mn,"{""Mn"": 2}",1.0,1.0,1.0,4.0,ok,1.0,69.47327901417248,69.47327901417248,69.47327901417248,Mn2P3O10
+NaV2P3O10,Na1O10P3,V->slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+NaFe2P3O10,Na1O10P3,Fe->slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Fe,"{""Fe"": 2}",1.0,1.0,1.0,2.0,ok,1.0,69.14815031652806,69.14815031652806,69.14815031652806,Fe2P3O10
+NaCr2P3O10,Na1O10P3,Cr->slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu2P3O10,Na1O10P3,Cu->slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Cu,"{""Cu"": 2}",1.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaTi2P3O10,Na1O10P3,Ti->slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMnFeP3O10,Na1O10P3,Fe/Mn mix slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Mn,"{""Mn"": 2, ""Fe"": 2}",1.0,1.0,1.0,3.0,ok,1.0,69.31033337989338,69.31033337989338,69.31033337989338,MnFeP3O10
+NaFeNiP3O10,Na1O10P3,Fe/Ni mix slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",1.0,1.0,1.0,2.0,ok,1.0,68.64369419439805,68.64369419439805,68.64369419439805,FeNiP3O10
+NaMnNiP3O10,Na1O10P3,Mn/Ni mix slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",1.0,1.0,1.0,3.0,ok,1.0,68.80351680825662,68.80351680825662,68.80351680825662,MnNiP3O10
+NaCoNiP3O10,Na1O10P3,Ni/Co mix slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",1.0,1.0,1.0,2.0,ok,1.0,68.1050205882425,68.1050205882425,68.1050205882425,CoNiP3O10
+NaFeCoP3O10,Na1O10P3,Fe/Co mix slot2.0,2,mp-25269_Na,NaNi2P3O10;NaCo2P3O10,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",1.0,1.0,1.0,2.0,ok,1.0,68.60156181570622,68.60156181570622,68.60156181570622,FeCoP3O10
+Na2Mn3(P2O7)2,Na2O14P4,Mn->slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Mn,"{""Mn"": 2}",2.0,2.0,1.0,6.0,ok,2.0,95.94567809228295,95.94567809228295,95.94567809228295,Mn3(P2O7)2
+Na2V3(P2O7)2,Na2O14P4,V->slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na2Fe3(P2O7)2,Na2O14P4,Fe->slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Fe,"{""Fe"": 2}",2.0,2.0,1.0,3.0,ok,2.0,95.48067152715225,95.48067152715225,95.48067152715225,Fe3(P2O7)2
+Na2Cr3(P2O7)2,Na2O14P4,Cr->slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2Cu3(P2O7)2,Na2O14P4,Cu->slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Cu,"{""Cu"": 2}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Co3(P2O7)2,Na2O14P4,Co->slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Co,"{""Co"": 2}",2.0,2.0,1.0,3.0,ok,2.0,93.93057190438671,93.93057190438671,93.93057190438671,Co3(P2O7)2
+Na2Ti3(P2O7)2,Na2O14P4,Ti->slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na2MnFe2(P2O7)2,Na2O14P4,Fe/Mn mix slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Fe,"{""Mn"": 2, ""Fe"": 2}",2.0,2.0,1.0,4.0,ok,2.0,95.63517208678138,95.63517208678138,95.63517208678138,MnFe2(P2O7)2
+Na2Fe2Ni(P2O7)2,Na2O14P4,Fe/Ni mix slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",2.0,2.0,1.0,3.0,ok,2.0,94.99867357579176,94.99867357579176,94.99867357579176,Fe2Ni(P2O7)2
+Na2Mn2Ni(P2O7)2,Na2O14P4,Mn/Ni mix slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",2.0,2.0,1.0,5.0,ok,2.0,95.30505357828342,95.30505357828342,95.30505357828342,Mn2Ni(P2O7)2
+Na2CoNi2(P2O7)2,Na2O14P4,Ni/Co mix slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",2.0,2.0,1.0,3.0,ok,2.0,94.00957796317327,94.00957796317327,94.00957796317327,CoNi2(P2O7)2
+Na2Fe2Co(P2O7)2,Na2O14P4,Fe/Co mix slot3.0,1,mp-25992_Na,Na2Ni3(P2O7)2,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",2.0,2.0,1.0,3.0,ok,2.0,94.95831815428292,94.95831815428292,94.95831815428292,Fe2Co(P2O7)2
+Na3Mn2(PO4)3,Na3O12P3,Mn->slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Mn,"{""Mn"": 3}",3.0,2.0,0.6666666666666666,2.0,ok,2.0,115.58353878835662,115.58353878835662,173.37530818253492,NaMn2(PO4)3
+Na3Ni2(PO4)3,Na3O12P3,Ni->slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Ni,"{""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Cu2(PO4)3,Na3O12P3,Cu->slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3Co2(PO4)3,Na3O12P3,Co->slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Co,"{""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3MnFe(PO4)3,Na3O12P3,Fe/Mn mix slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Mn,"{""Mn"": 3, ""Fe"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,57.67896905003953,57.67896905003953,173.03690715011857,Na2MnFe(PO4)3
+Na3FeNi(PO4)3,Na3O12P3,Fe/Ni mix slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Fe,"{""Fe"": 3, ""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3MnNi(PO4)3,Na3O12P3,Mn/Ni mix slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Mn,"{""Mn"": 4, ""Ni"": 2}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,57.3275518076483,57.3275518076483,171.98265542294487,Na2MnNi(PO4)3
+Na3CoNi(PO4)3,Na3O12P3,Ni/Co mix slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Ni,"{""Co"": 3, ""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3FeCo(PO4)3,Na3O12P3,Fe/Co mix slot2.0,5,mp-26104_Na,Na3V2(PO4)3;Na3V2(PO4)3;Na3Cr2(PO4)3;Na3Fe2(PO4)3;Na3Ti2(PO4)3,polyanionic,Fe,"{""Fe"": 3, ""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na6Mn9(PO4)8,Na6O32P8,Mn->slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Mn,"{""Mn"": 2}",6.0,6.0,1.0,18.0,ok,6.0,115.51101926445156,115.51101926445156,115.51101926445156,Mn9(PO4)8
+Na6V9(PO4)8,Na6O32P8,V->slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na6Fe9(PO4)8,Na6O32P8,Fe->slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Fe,"{""Fe"": 2}",6.0,6.0,1.0,9.0,ok,6.0,114.83769219369105,114.83769219369105,114.83769219369105,Fe9(PO4)8
+Na6Ni9(PO4)8,Na6O32P8,Ni->slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Ni,"{""Ni"": 2}",6.0,6.0,1.0,9.0,ok,6.0,112.77315072208786,112.77315072208786,112.77315072208786,Ni9(PO4)8
+Na6Cr9(PO4)8,Na6O32P8,Cr->slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na6Co9(PO4)8,Na6O32P8,Co->slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Co,"{""Co"": 2}",6.0,6.0,1.0,9.0,ok,6.0,112.60272811143913,112.60272811143913,112.60272811143913,Co9(PO4)8
+Na6Ti9(PO4)8,Na6O32P8,Ti->slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na6MnFe8(PO4)8,Na6O32P8,Fe/Mn mix slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Fe,"{""Mn"": 2, ""Fe"": 2}",6.0,6.0,1.0,10.0,ok,6.0,114.91211841686413,114.91211841686413,114.91211841686413,MnFe8(PO4)8
+Na6Fe8Ni(PO4)8,Na6O32P8,Fe/Ni mix slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",6.0,6.0,1.0,9.0,ok,6.0,114.60457337354433,114.60457337354433,114.60457337354433,Fe8Ni(PO4)8
+Na6Mn8Ni(PO4)8,Na6O32P8,Mn/Ni mix slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",6.0,6.0,1.0,17.0,ok,6.0,115.20026446536825,115.20026446536825,115.20026446536825,Mn8Ni(PO4)8
+Na6CoNi8(PO4)8,Na6O32P8,Ni/Co mix slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",6.0,6.0,1.0,9.0,ok,6.0,112.75418940596107,112.75418940596107,112.75418940596107,CoNi8(PO4)8
+Na6Fe8Co(PO4)8,Na6O32P8,Fe/Co mix slot9.0,1,mp-26304_Na,Na6Cu9(PO4)8,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",6.0,6.0,1.0,9.0,ok,6.0,114.58499125107777,114.58499125107777,114.58499125107777,Fe8Co(PO4)8
+Na4Mn5(P3O11)2,Na4O22P6,Mn->slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Mn,"{""Mn"": 2}",4.0,4.0,1.0,10.0,ok,4.0,118.52786322693821,118.52786322693821,118.52786322693821,Mn5(P3O11)2
+Na4V5(P3O11)2,Na4O22P6,V->slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na4Fe5(P3O11)2,Na4O22P6,Fe->slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Fe,"{""Fe"": 2}",4.0,4.0,1.0,5.0,ok,4.0,117.93656593481863,117.93656593481863,117.93656593481863,Fe5(P3O11)2
+Na4Cr5(P3O11)2,Na4O22P6,Cr->slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na4Cu5(P3O11)2,Na4O22P6,Cu->slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Cu,"{""Cu"": 2}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Co5(P3O11)2,Na4O22P6,Co->slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Co,"{""Co"": 2}",4.0,4.0,1.0,5.0,ok,4.0,115.9666953617843,115.9666953617843,115.9666953617843,Co5(P3O11)2
+Na4Ti5(P3O11)2,Na4O22P6,Ti->slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na4MnFe4(P3O11)2,Na4O22P6,Fe/Mn mix slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Fe,"{""Mn"": 2, ""Fe"": 2}",4.0,4.0,1.0,6.0,ok,4.0,118.05435295522867,118.05435295522867,118.05435295522867,MnFe4(P3O11)2
+Na4Fe4Ni(P3O11)2,Na4O22P6,Fe/Ni mix slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",4.0,4.0,1.0,5.0,ok,4.0,117.56816526674272,117.56816526674272,117.56816526674272,Fe4Ni(P3O11)2
+Na4Mn4Ni(P3O11)2,Na4O22P6,Mn/Ni mix slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",4.0,4.0,1.0,9.0,ok,4.0,118.03777566190844,118.03777566190844,118.03777566190844,Mn4Ni(P3O11)2
+Na4CoNi4(P3O11)2,Na4O22P6,Ni/Co mix slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",4.0,4.0,1.0,5.0,ok,4.0,116.08714312322687,116.08714312322687,116.08714312322687,CoNi4(P3O11)2
+Na4Fe4Co(P3O11)2,Na4O22P6,Fe/Co mix slot5.0,1,mp-26314_Na,Na4Ni5(P3O11)2,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",4.0,4.0,1.0,5.0,ok,4.0,117.53725614781735,117.53725614781735,117.53725614781735,Fe4Co(P3O11)2
+Na7Mn4(PO4)6,Na7O24P6,Mn->slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7V4(PO4)6,Na7O24P6,V->slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na7Fe4(PO4)6,Na7O24P6,Fe->slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Ni4(PO4)6,Na7O24P6,Ni->slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na7Cu4(PO4)6,Na7O24P6,Cu->slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na7Co4(PO4)6,Na7O24P6,Co->slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+Na7Ti4(PO4)6,Na7O24P6,Ti->slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na7Mn2Fe2(PO4)6,Na7O24P6,Fe/Mn mix slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7Fe2Ni2(PO4)6,Na7O24P6,Fe/Ni mix slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na7Mn2Ni2(PO4)6,Na7O24P6,Mn/Ni mix slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na7Co2Ni2(PO4)6,Na7O24P6,Ni/Co mix slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na7Fe2Co2(PO4)6,Na7O24P6,Fe/Co mix slot4.0,1,mp-26500_Na,Na7Cr4(PO4)6,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2VP2O7,Na2O7P2,V->slot1.0,4,mp-26646_Na,Na2CoP2O7;Na2CuP2O7;Na2MnP2O7;Na2CuP2O7,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na2FeP2O7,Na2O7P2,Fe->slot1.0,4,mp-26646_Na,Na2CoP2O7;Na2CuP2O7;Na2MnP2O7;Na2CuP2O7,polyanionic,Fe,"{""Fe"": 2}",2.0,1.0,0.5,1.0,ok,1.0,97.18855886846904,97.18855886846904,194.3771177369381,NaFeP2O7
+Na2NiP2O7,Na2O7P2,Ni->slot1.0,4,mp-26646_Na,Na2CoP2O7;Na2CuP2O7;Na2MnP2O7;Na2CuP2O7,polyanionic,Ni,"{""Ni"": 2}",2.0,1.0,0.5,1.0,ok,1.0,96.19496327380656,96.19496327380656,192.38992654761313,NaNiP2O7
+Na2CrP2O7,Na2O7P2,Cr->slot1.0,4,mp-26646_Na,Na2CoP2O7;Na2CuP2O7;Na2MnP2O7;Na2CuP2O7,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2TiP2O7,Na2O7P2,Ti->slot1.0,4,mp-26646_Na,Na2CoP2O7;Na2CuP2O7;Na2MnP2O7;Na2CuP2O7,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na7Mn4P9O32,Na7O32P9,Mn->slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Mn,"{""Mn"": 3}",7.0,4.0,0.5714285714285714,4.0,ok,4.0,91.51751428647397,91.51751428647397,160.15565000132946,Na3Mn4P9O32
+Na7V4P9O32,Na7O32P9,V->slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,V,"{""V"": 3}",7.0,7.0,1.0,8.0,ok,4.0,92.78371302317947,162.37149779056406,162.37149779056406,V4P9O32
+Na7Ni4P9O32,Na7O32P9,Ni->slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Ni,"{""Ni"": 3}",7.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na7Cu4P9O32,Na7O32P9,Cu->slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na7Co4P9O32,Na7O32P9,Co->slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Co,"{""Co"": 3}",7.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na7Ti4P9O32,Na7O32P9,Ti->slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Ti,"{""Ti"": 3}",7.0,4.0,0.5714285714285714,4.0,ok,4.0,93.78188740401043,93.78188740401043,164.11830295701824,Na3Ti4P9O32
+Na7Mn2Fe2P9O32,Na7O32P9,Fe/Mn mix slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Mn,"{""Mn"": 3, ""Fe"": 3}",7.0,2.0,0.2857142857142857,2.0,ok,2.0,45.688010894805714,45.688010894805714,159.90803813182,Na5Mn2Fe2P9O32
+Na7Fe2Ni2P9O32,Na7O32P9,Fe/Ni mix slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Fe,"{""Fe"": 3, ""Ni"": 3}",7.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na7Mn2Ni2P9O32,Na7O32P9,Mn/Ni mix slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Mn,"{""Mn"": 4, ""Ni"": 2}",7.0,2.0,0.2857142857142857,2.0,ok,2.0,45.467239389595896,45.467239389595896,159.13533786358562,Na5Mn2Ni2P9O32
+Na7Co2Ni2P9O32,Na7O32P9,Ni/Co mix slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Ni,"{""Co"": 3, ""Ni"": 3}",7.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na7Fe2Co2P9O32,Na7O32P9,Fe/Co mix slot4.0,2,mp-27102_Na,Na7Fe4P9O32;Na7Cr4P9O32,polyanionic,Fe,"{""Fe"": 3, ""Co"": 3}",7.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Mn3(PO4)4,Na3O16P4,Mn->slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Mn,"{""Mn"": 3}",3.0,3.0,1.0,3.0,ok,3.0,131.02251822358866,131.02251822358866,131.02251822358866,Mn3(PO4)4
+Na3V3(PO4)4,Na3O16P4,V->slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,V,"{""V"": 3}",3.0,3.0,1.0,6.0,ok,3.0,133.63339794901398,133.63339794901398,133.63339794901398,V3(PO4)4
+Na3Ni3(PO4)4,Na3O16P4,Ni->slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Ni,"{""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Cr3(PO4)4,Na3O16P4,Cr->slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Cr,"{""Cr"": 3}",3.0,3.0,1.0,3.0,ok,3.0,132.93439125570922,132.93439125570922,132.93439125570922,Cr3(PO4)4
+Na3Cu3(PO4)4,Na3O16P4,Cu->slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3Co3(PO4)4,Na3O16P4,Co->slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Co,"{""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Ti3(PO4)4,Na3O16P4,Ti->slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Ti,"{""Ti"": 3}",3.0,3.0,1.0,3.0,ok,3.0,135.7138362498204,135.7138362498204,135.7138362498204,Ti3(PO4)4
+Na3MnFe2(PO4)4,Na3O16P4,Fe/Mn mix slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Fe,"{""Mn"": 3, ""Fe"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,43.545459122279716,43.545459122279716,130.63637736683913,Na2MnFe2(PO4)4
+Na3Fe2Ni(PO4)4,Na3O16P4,Fe/Ni mix slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Fe,"{""Fe"": 3, ""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Mn2Ni(PO4)4,Na3O16P4,Mn/Ni mix slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Mn,"{""Mn"": 3, ""Ni"": 3}",3.0,2.0,0.6666666666666666,2.0,ok,2.0,86.81706727594177,86.81706727594177,130.22560091391264,NaMn2Ni(PO4)4
+Na3CoNi2(PO4)4,Na3O16P4,Ni/Co mix slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Ni,"{""Co"": 3, ""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Fe2Co(PO4)4,Na3O16P4,Fe/Co mix slot3.0,1,mp-31829_Na,Na3Fe3(PO4)4,polyanionic,Fe,"{""Fe"": 3, ""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+NaMn7(PO4)6,Na1O24P6,Mn->slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+NaV7(PO4)6,Na1O24P6,V->slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+NaNi7(PO4)6,Na1O24P6,Ni->slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+NaCr7(PO4)6,Na1O24P6,Cr->slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+NaCu7(PO4)6,Na1O24P6,Cu->slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+NaCo7(PO4)6,Na1O24P6,Co->slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+NaTi7(PO4)6,Na1O24P6,Ti->slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+NaMnFe6(PO4)6,Na1O24P6,Fe/Mn mix slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaFe6Ni(PO4)6,Na1O24P6,Fe/Ni mix slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+NaMn6Ni(PO4)6,Na1O24P6,Mn/Ni mix slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+NaCoNi6(PO4)6,Na1O24P6,Ni/Co mix slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+NaFe6Co(PO4)6,Na1O24P6,Fe/Co mix slot7.0,1,mp-510351_Na,NaFe7(PO4)6,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2V(PO3)5,Na2O15P5,V->slot1.0,1,mp-553997_Na,Na2Mn(PO3)5,polyanionic,V,"{""V"": 3}",2.0,2.0,1.0,2.0,ok,1.0,54.49883057244454,108.99766114488908,108.99766114488908,V(PO3)5
+Na2Fe(PO3)5,Na2O15P5,Fe->slot1.0,1,mp-553997_Na,Na2Mn(PO3)5,polyanionic,Fe,"{""Fe"": 3}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Ni(PO3)5,Na2O15P5,Ni->slot1.0,1,mp-553997_Na,Na2Mn(PO3)5,polyanionic,Ni,"{""Ni"": 3}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Cr(PO3)5,Na2O15P5,Cr->slot1.0,1,mp-553997_Na,Na2Mn(PO3)5,polyanionic,Cr,"{""Cr"": 3}",2.0,1.0,0.5,1.0,ok,1.0,54.38221057911891,54.38221057911891,108.76442115823782,NaCr(PO3)5
+Na2Cu(PO3)5,Na2O15P5,Cu->slot1.0,1,mp-553997_Na,Na2Mn(PO3)5,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2Co(PO3)5,Na2O15P5,Co->slot1.0,1,mp-553997_Na,Na2Mn(PO3)5,polyanionic,Co,"{""Co"": 3}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2Ti(PO3)5,Na2O15P5,Ti->slot1.0,1,mp-553997_Na,Na2Mn(PO3)5,polyanionic,Ti,"{""Ti"": 3}",2.0,1.0,0.5,1.0,ok,1.0,54.84168810864945,54.84168810864945,109.6833762172989,NaTi(PO3)5
+Na2V3(PO4)3,Na2O12P3,V->slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na2Ni3(PO4)3,Na2O12P3,Ni->slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Cr3(PO4)3,Na2O12P3,Cr->slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2Cu3(PO4)3,Na2O12P3,Cu->slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2Co3(PO4)3,Na2O12P3,Co->slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+Na2Ti3(PO4)3,Na2O12P3,Ti->slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na2MnFe2(PO4)3,Na2O12P3,Fe/Mn mix slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Fe,"{""Mn"": 3, ""Fe"": 2}",2.0,2.0,1.0,3.0,ok,2.0,107.73995499792899,107.73995499792899,107.73995499792899,MnFe2(PO4)3
+Na2Fe2Ni(PO4)3,Na2O12P3,Fe/Ni mix slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 3}",2.0,2.0,1.0,2.0,ok,2.0,106.9328129210377,106.9328129210377,106.9328129210377,Fe2Ni(PO4)3
+Na2Mn2Ni(PO4)3,Na2O12P3,Mn/Ni mix slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 3}",2.0,2.0,1.0,4.0,ok,2.0,107.32116291732613,107.32116291732613,107.32116291732613,Mn2Ni(PO4)3
+Na2CoNi2(PO4)3,Na2O12P3,Ni/Co mix slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Ni,"{""Co"": 3, ""Ni"": 2}",2.0,2.0,1.0,2.0,ok,2.0,105.68123611386586,105.68123611386586,105.68123611386586,CoNi2(PO4)3
+Na2Fe2Co(PO4)3,Na2O12P3,Fe/Co mix slot3.0,2,mp-556692_Na,Na2Fe3(PO4)3;Na2Mn3(PO4)3,polyanionic,Fe,"{""Fe"": 2, ""Co"": 3}",2.0,2.0,1.0,2.0,ok,2.0,106.88168411962103,106.88168411962103,106.88168411962103,Fe2Co(PO4)3
+Na2Mn(PO3)4,Na2O12P4,Mn->slot1.0,1,mp-557171_Na,Na2Cu(PO3)4,polyanionic,Mn,"{""Mn"": 2}",2.0,2.0,1.0,2.0,ok,1.0,64.30213983568571,128.60427967137142,128.60427967137142,Mn(PO3)4
+Na2V(PO3)4,Na2O12P4,V->slot1.0,1,mp-557171_Na,Na2Cu(PO3)4,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na2Fe(PO3)4,Na2O12P4,Fe->slot1.0,1,mp-557171_Na,Na2Cu(PO3)4,polyanionic,Fe,"{""Fe"": 2}",2.0,1.0,0.5,1.0,ok,1.0,64.16252427935768,64.16252427935768,128.32504855871537,NaFe(PO3)4
+Na2Ni(PO3)4,Na2O12P4,Ni->slot1.0,1,mp-557171_Na,Na2Cu(PO3)4,polyanionic,Ni,"{""Ni"": 2}",2.0,1.0,0.5,1.0,ok,1.0,63.72796038277518,63.72796038277518,127.45592076555036,NaNi(PO3)4
+Na2Cr(PO3)4,Na2O12P4,Cr->slot1.0,1,mp-557171_Na,Na2Cu(PO3)4,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2Co(PO3)4,Na2O12P4,Co->slot1.0,1,mp-557171_Na,Na2Cu(PO3)4,polyanionic,Co,"{""Co"": 2}",2.0,1.0,0.5,1.0,ok,1.0,63.69164473367761,63.69164473367761,127.38328946735523,NaCo(PO3)4
+Na2Ti(PO3)4,Na2O12P4,Ti->slot1.0,1,mp-557171_Na,Na2Cu(PO3)4,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na2Mn3P2O13,Na2O13P2,Mn->slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2Fe3P2O13,Na2O13P2,Fe->slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Ni3P2O13,Na2O13P2,Ni->slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Cr3P2O13,Na2O13P2,Cr->slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2Cu3P2O13,Na2O13P2,Cu->slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na2Co3P2O13,Na2O13P2,Co->slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+Na2Ti3P2O13,Na2O13P2,Ti->slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na2MnFe2P2O13,Na2O13P2,Fe/Mn mix slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Fe2NiP2O13,Na2O13P2,Fe/Ni mix slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2Mn2NiP2O13,Na2O13P2,Mn/Ni mix slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na2CoNi2P2O13,Na2O13P2,Ni/Co mix slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na2Fe2CoP2O13,Na2O13P2,Fe/Co mix slot3.0,1,mp-558049_Na,Na2V3P2O13,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na3Mn2(PS4)3,Na3P3S12,Mn->slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Mn,"{""Mn"": 3}",3.0,2.0,0.6666666666666666,2.0,ok,2.0,81.64379412500679,81.64379412500679,122.46569118751017,NaMn2(PS4)3
+Na3V2(PS4)3,Na3P3S12,V->slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,V,"{""V"": 3}",3.0,3.0,1.0,4.0,ok,2.0,82.65001196202282,123.97501794303422,123.97501794303422,V2(PS4)3
+Na3Fe2(PS4)3,Na3P3S12,Fe->slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Fe,"{""Fe"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Ni2(PS4)3,Na3P3S12,Ni->slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Ni,"{""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Cu2(PS4)3,Na3P3S12,Cu->slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3Co2(PS4)3,Na3P3S12,Co->slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Co,"{""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3Ti2(PS4)3,Na3P3S12,Ti->slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Ti,"{""Ti"": 3}",3.0,2.0,0.6666666666666666,2.0,ok,2.0,83.44112542607296,83.44112542607296,125.16168813910943,NaTi2(PS4)3
+Na3MnFe(PS4)3,Na3P3S12,Fe/Mn mix slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Mn,"{""Mn"": 3, ""Fe"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,40.76558339799065,40.76558339799065,122.29675019397195,Na2MnFe(PS4)3
+Na3FeNi(PS4)3,Na3P3S12,Fe/Ni mix slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Fe,"{""Fe"": 3, ""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3MnNi(PS4)3,Na3P3S12,Mn/Ni mix slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Mn,"{""Mn"": 4, ""Ni"": 2}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,40.58972949944018,40.58972949944018,121.76918849832053,Na2MnNi(PS4)3
+Na3CoNi(PS4)3,Na3P3S12,Ni/Co mix slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Ni,"{""Co"": 3, ""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3FeCo(PS4)3,Na3P3S12,Fe/Co mix slot2.0,1,mp-559281_Na,Na3Cr2(PS4)3,other,Fe,"{""Fe"": 3, ""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Mn3P4O15,Na4O15P4,Mn->slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Mn,"{""Mn"": 2}",4.0,4.0,1.0,6.0,ok,3.0,129.54683608166533,172.7291147755538,172.7291147755538,Mn3P4O15
+Na4V3P4O15,Na4O15P4,V->slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na4Cr3P4O15,Na4O15P4,Cr->slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na4Cu3P4O15,Na4O15P4,Cu->slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Cu,"{""Cu"": 2}",4.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na4Ti3P4O15,Na4O15P4,Ti->slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na4MnFe2P4O15,Na4O15P4,Fe/Mn mix slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Fe,"{""Mn"": 2, ""Fe"": 2}",4.0,4.0,1.0,4.0,ok,3.0,129.1693317767142,172.2257757022856,172.2257757022856,MnFe2P4O15
+Na4Fe2NiP4O15,Na4O15P4,Fe/Ni mix slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",4.0,3.0,0.75,3.0,ok,3.0,128.39473164836426,128.39473164836426,171.19297553115237,NaFe2NiP4O15
+Na4Mn2NiP4O15,Na4O15P4,Mn/Ni mix slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",4.0,4.0,1.0,5.0,ok,3.0,128.76771537110994,171.69028716147994,171.69028716147994,Mn2NiP4O15
+Na4CoNi2P4O15,Na4O15P4,Ni/Co mix slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",4.0,3.0,0.75,3.0,ok,3.0,127.18899046197083,127.18899046197083,169.58532061596114,NaCoNi2P4O15
+Na4Fe2CoP4O15,Na4O15P4,Fe/Co mix slot3.0,2,mp-560780_Na,Na4Ni3P4O15;Na4Co3P4O15,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",4.0,3.0,0.75,3.0,ok,3.0,128.34558564419004,128.34558564419004,171.12744752558675,NaFe2CoP4O15
+Na6V3(PO4)4,Na6O16P4,V->slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na6Fe3(PO4)4,Na6O16P4,Fe->slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Fe,"{""Fe"": 2}",6.0,3.0,0.5,3.0,ok,3.0,117.31725411437012,117.31725411437012,234.63450822874023,Na3Fe3(PO4)4
+Na6Ni3(PO4)4,Na6O16P4,Ni->slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Ni,"{""Ni"": 2}",6.0,3.0,0.5,3.0,ok,3.0,115.87253118596277,115.87253118596277,231.74506237192554,Na3Ni3(PO4)4
+Na6Cr3(PO4)4,Na6O16P4,Cr->slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na6Cu3(PO4)4,Na6O16P4,Cu->slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Cu,"{""Cu"": 2}",6.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na6Co3(PO4)4,Na6O16P4,Co->slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Co,"{""Co"": 2}",6.0,3.0,0.5,3.0,ok,3.0,115.75252812962339,115.75252812962339,231.50505625924677,Na3Co3(PO4)4
+Na6Ti3(PO4)4,Na6O16P4,Ti->slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na6MnFe2(PO4)4,Na6O16P4,Fe/Mn mix slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Fe,"{""Mn"": 2, ""Fe"": 2}",6.0,4.0,0.6666666666666666,4.0,ok,3.0,117.47270906710669,156.63027875614227,234.94541813421338,Na2MnFe2(PO4)4
+Na6Fe2Ni(PO4)4,Na6O16P4,Fe/Ni mix slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Fe,"{""Fe"": 2, ""Ni"": 2}",6.0,3.0,0.5,3.0,ok,3.0,116.8316934596912,116.8316934596912,233.6633869193824,Na3Fe2Ni(PO4)4
+Na6Mn2Ni(PO4)4,Na6O16P4,Mn/Ni mix slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Mn,"{""Mn"": 2, ""Ni"": 2}",6.0,5.0,0.8333333333333334,5.0,ok,3.0,117.14044078977216,195.23406798295363,234.2808815795443,NaMn2Ni(PO4)4
+Na6CoNi2(PO4)4,Na6O16P4,Ni/Co mix slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Ni,"{""Co"": 2, ""Ni"": 2}",6.0,3.0,0.5,3.0,ok,3.0,115.83250253014083,115.83250253014083,231.66500506028166,Na3CoNi2(PO4)4
+Na6Fe2Co(PO4)4,Na6O16P4,Fe/Co mix slot3.0,1,mp-697730_Na,Na6Mn3(PO4)4,polyanionic,Fe,"{""Fe"": 2, ""Co"": 2}",6.0,3.0,0.5,3.0,ok,3.0,116.79099948411073,116.79099948411073,233.58199896822146,Na3Fe2Co(PO4)4
+Na8Mn7(PO4)8,Na8O32P8,Mn->slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na8V7(PO4)8,Na8O32P8,V->slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na8Ni7(PO4)8,Na8O32P8,Ni->slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na8Cr7(PO4)8,Na8O32P8,Cr->slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na8Cu7(PO4)8,Na8O32P8,Cu->slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na8Co7(PO4)8,Na8O32P8,Co->slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+Na8Ti7(PO4)8,Na8O32P8,Ti->slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na8MnFe6(PO4)8,Na8O32P8,Fe/Mn mix slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Fe,"{""Mn"": 4, ""Fe"": 2}",8.0,6.0,0.75,6.0,ok,6.0,120.57377004163675,120.57377004163675,160.76502672218234,Na2MnFe6(PO4)8
+Na8Fe6Ni(PO4)8,Na8O32P8,Fe/Ni mix slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na8Mn6Ni(PO4)8,Na8O32P8,Mn/Ni mix slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na8CoNi6(PO4)8,Na8O32P8,Ni/Co mix slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na8Fe6Co(PO4)8,Na8O32P8,Fe/Co mix slot7.0,1,mp-760263_Na,Na8Fe7(PO4)8,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na11Mn8(PO4)12,Na11O48P12,Mn->slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na11V8(PO4)12,Na11O48P12,V->slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na11Fe8(PO4)12,Na11O48P12,Fe->slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na11Ni8(PO4)12,Na11O48P12,Ni->slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na11Cr8(PO4)12,Na11O48P12,Cr->slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na11Cu8(PO4)12,Na11O48P12,Cu->slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na11Co8(PO4)12,Na11O48P12,Co->slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Co,,,,,,rejected_oxidation_state,,,,,
+Na11Mn4Fe4(PO4)12,Na11O48P12,Fe/Mn mix slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na11Fe4Ni4(PO4)12,Na11O48P12,Fe/Ni mix slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na11Mn4Ni4(PO4)12,Na11O48P12,Mn/Ni mix slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Mn,,,,,,rejected_oxidation_state,,,,,
+Na11Co4Ni4(PO4)12,Na11O48P12,Ni/Co mix slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Ni,,,,,,rejected_oxidation_state,,,,,
+Na11Fe4Co4(PO4)12,Na11O48P12,Fe/Co mix slot8.0,1,mp-761068_Na,Na11Ti8(PO4)12,polyanionic,Fe,,,,,,rejected_oxidation_state,,,,,
+Na2VPO4F,F1Na2O4P1,V->slot1.0,1,mp-556404_Na,Na2MnPO4F,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na2FePO4F,F1Na2O4P1,Fe->slot1.0,1,mp-556404_Na,Na2MnPO4F,polyanionic,Fe,"{""Fe"": 2}",2.0,1.0,0.5,1.0,ok,1.0,124.19920580597093,124.19920580597093,248.39841161194187,NaFePO4F
+Na2NiPO4F,F1Na2O4P1,Ni->slot1.0,1,mp-556404_Na,Na2MnPO4F,polyanionic,Ni,"{""Ni"": 2}",2.0,1.0,0.5,1.0,ok,1.0,122.58118237443647,122.58118237443647,245.16236474887293,NaNiPO4F
+Na2CrPO4F,F1Na2O4P1,Cr->slot1.0,1,mp-556404_Na,Na2MnPO4F,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na2CuPO4F,F1Na2O4P1,Cu->slot1.0,1,mp-556404_Na,Na2MnPO4F,polyanionic,Cu,"{""Cu"": 2}",2.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na2CoPO4F,F1Na2O4P1,Co->slot1.0,1,mp-556404_Na,Na2MnPO4F,polyanionic,Co,"{""Co"": 2}",2.0,1.0,0.5,1.0,ok,1.0,122.44688952419034,122.44688952419034,244.89377904838068,NaCoPO4F
+Na2TiPO4F,F1Na2O4P1,Ti->slot1.0,1,mp-556404_Na,Na2MnPO4F,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,
+Na3NiBAsO7,As1B1Na3O7,Ni->slot1.0,4,mp-755361_Na,Na3VBAsO7;Na3FeBAsO7;Na3MnBAsO7;Na3CoBAsO7,polyanionic,Ni,"{""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3CrBAsO7,As1B1Na3O7,Cr->slot1.0,4,mp-755361_Na,Na3VBAsO7;Na3FeBAsO7;Na3MnBAsO7;Na3CoBAsO7,polyanionic,Cr,"{""Cr"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,84.09790364643706,84.09790364643706,252.29371093931115,Na2CrBAsO7
+Na3CuBAsO7,As1B1Na3O7,Cu->slot1.0,4,mp-755361_Na,Na3VBAsO7;Na3FeBAsO7;Na3MnBAsO7;Na3CoBAsO7,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3TiBAsO7,As1B1Na3O7,Ti->slot1.0,4,mp-755361_Na,Na3VBAsO7;Na3FeBAsO7;Na3MnBAsO7;Na3CoBAsO7,polyanionic,Ti,"{""Ti"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,85.20180578578044,85.20180578578044,255.60541735734128,Na2TiBAsO7
+Na3NiBPO7,B1Na3O7P1,Ni->slot1.0,3,mp-756274_Na,Na3FeBPO7;Na3VBPO7;Na3MnBPO7,polyanionic,Ni,"{""Ni"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3CrBPO7,B1Na3O7P1,Cr->slot1.0,3,mp-756274_Na,Na3FeBPO7;Na3VBPO7;Na3MnBPO7,polyanionic,Cr,"{""Cr"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,97.55004289981925,97.55004289981925,292.65012869945775,Na2CrBPO7
+Na3CuBPO7,B1Na3O7P1,Cu->slot1.0,3,mp-756274_Na,Na3FeBPO7;Na3VBPO7;Na3MnBPO7,polyanionic,Cu,,,,,,rejected_oxidation_state,,,,,
+Na3CoBPO7,B1Na3O7P1,Co->slot1.0,3,mp-756274_Na,Na3FeBPO7;Na3VBPO7;Na3MnBPO7,polyanionic,Co,"{""Co"": 3}",3.0,0.0,0.0,0.0,no_redox_capacity,,,,,
+Na3TiBPO7,B1Na3O7P1,Ti->slot1.0,3,mp-756274_Na,Na3FeBPO7;Na3VBPO7;Na3MnBPO7,polyanionic,Ti,"{""Ti"": 3}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,99.03847147552406,99.03847147552406,297.11541442657216,Na2TiBPO7
+Na3VBSO7,B1Na3O7S1,V->slot1.0,2,mp-770795_Na,Na3CuBSO7;Na3MnBSO7,polyanionic,V,,,,,,rejected_oxidation_state,,,,,
+Na3FeBSO7,B1Na3O7S1,Fe->slot1.0,2,mp-770795_Na,Na3CuBSO7;Na3MnBSO7,polyanionic,Fe,"{""Fe"": 2}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,95.8270017464606,95.8270017464606,287.4810052393818,Na2FeBSO7
+Na3NiBSO7,B1Na3O7S1,Ni->slot1.0,2,mp-770795_Na,Na3CuBSO7;Na3MnBSO7,polyanionic,Ni,"{""Ni"": 2}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,94.86091220978285,94.86091220978285,284.5827366293485,Na2NiBSO7
+Na3CrBSO7,B1Na3O7S1,Cr->slot1.0,2,mp-770795_Na,Na3CuBSO7;Na3MnBSO7,polyanionic,Cr,,,,,,rejected_oxidation_state,,,,,
+Na3CoBSO7,B1Na3O7S1,Co->slot1.0,2,mp-770795_Na,Na3CuBSO7;Na3MnBSO7,polyanionic,Co,"{""Co"": 2}",3.0,1.0,0.3333333333333333,1.0,ok,1.0,94.78046935406758,94.78046935406758,284.3414080622027,Na2CoBSO7
+Na3TiBSO7,B1Na3O7S1,Ti->slot1.0,2,mp-770795_Na,Na3CuBSO7;Na3MnBSO7,polyanionic,Ti,,,,,,rejected_oxidation_state,,,,,

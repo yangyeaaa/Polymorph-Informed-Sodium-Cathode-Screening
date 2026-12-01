@@ -1,0 +1,22 @@
+{
+ "floors": {
+  "average_voltage": {
+   "polyanionic": 0.05246999916874597,
+   "oxide": 0.5344741542800259,
+   "other": 0.2500798843397443
+  },
+  "max_delta_volume": {
+   "polyanionic": 0.0015317889764865208,
+   "oxide": 0.01014790494648627,
+   "other": 0.005366720007707801
+  }
+ },
+ "q": {
+  "average_voltage": 1.7489548965720079,
+  "max_delta_volume": 1.9832466672717153
+ },
+ "q_raw": {
+  "average_voltage": 5.036269179887837,
+  "max_delta_volume": 5.0565233673994685
+ }
+}
